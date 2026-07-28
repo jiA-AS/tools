@@ -1,0 +1,112 @@
+{
+  "schema": "vivado-ip-recipe/v1",
+  "created_at": "2026-07-12T20:02:25",
+  "ip_name": "mult_gen",
+  "recipe_name": "hx7a75_iptest_signed16x16_full32",
+  "module_name": "mult_16x16_full",
+  "version": "12.0",
+  "status": "validated",
+  "config": {
+    "CONFIG.Multiplier_Construction": "Use_Mults",
+    "CONFIG.PortAWidth": "16",
+    "CONFIG.PortBWidth": "16",
+    "CONFIG.PipeStages": "3"
+  },
+  "defaults": {
+    "CONFIG.CLK_INTF.FREQ_HZ": "10000000",
+    "CONFIG.CLK_INTF.INSERT_VIP": "0",
+    "CONFIG.CcmImp": "Distributed_Memory",
+    "CONFIG.ClockEnable": "false",
+    "CONFIG.Component_Name": "probe_mult_gen",
+    "CONFIG.ConstValue": "129",
+    "CONFIG.InternalUser": "0",
+    "CONFIG.MultType": "Parallel_Multiplier",
+    "CONFIG.Multiplier_Construction": "Use_LUTs",
+    "CONFIG.OptGoal": "Speed",
+    "CONFIG.OutputWidthHigh": "35",
+    "CONFIG.OutputWidthLow": "0",
+    "CONFIG.PipeStages": "1",
+    "CONFIG.PortAType": "Signed",
+    "CONFIG.PortAWidth": "18",
+    "CONFIG.PortBType": "Signed",
+    "CONFIG.PortBWidth": "18",
+    "CONFIG.RoundPoint": "0",
+    "CONFIG.SCLR_INTF.INSERT_VIP": "0",
+    "CONFIG.SclrCePriority": "SCLR_Overrides_CE",
+    "CONFIG.SyncClear": "false",
+    "CONFIG.UseRounding": "false",
+    "CONFIG.Use_Custom_Output_Width": "false",
+    "CONFIG.ZeroDetect": "false"
+  },
+  "final": {
+    "CONFIG.CLK_INTF.FREQ_HZ": "10000000",
+    "CONFIG.CLK_INTF.INSERT_VIP": "0",
+    "CONFIG.CcmImp": "Distributed_Memory",
+    "CONFIG.ClockEnable": "false",
+    "CONFIG.Component_Name": "mult_16x16_full",
+    "CONFIG.ConstValue": "129",
+    "CONFIG.InternalUser": "0",
+    "CONFIG.MultType": "Parallel_Multiplier",
+    "CONFIG.Multiplier_Construction": "Use_Mults",
+    "CONFIG.OptGoal": "Speed",
+    "CONFIG.OutputWidthHigh": "31",
+    "CONFIG.OutputWidthLow": "0",
+    "CONFIG.PipeStages": "3",
+    "CONFIG.PortAType": "Signed",
+    "CONFIG.PortAWidth": "16",
+    "CONFIG.PortBType": "Signed",
+    "CONFIG.PortBWidth": "16",
+    "CONFIG.RoundPoint": "0",
+    "CONFIG.SCLR_INTF.INSERT_VIP": "0",
+    "CONFIG.SclrCePriority": "SCLR_Overrides_CE",
+    "CONFIG.SyncClear": "false",
+    "CONFIG.UseRounding": "false",
+    "CONFIG.Use_Custom_Output_Width": "false",
+    "CONFIG.ZeroDetect": "false"
+  },
+  "ports": [
+    "A",
+    "B",
+    "CLK",
+    "P"
+  ],
+  "generated_files": [],
+  "audit": {
+    "status": "ok",
+    "changes": {
+      "CONFIG.Component_Name": {
+        "default": "probe_mult_gen",
+        "final": "mult_16x16_full"
+      },
+      "CONFIG.Multiplier_Construction": {
+        "default": "Use_LUTs",
+        "final": "Use_Mults"
+      },
+      "CONFIG.OutputWidthHigh": {
+        "default": "35",
+        "final": "31"
+      },
+      "CONFIG.PipeStages": {
+        "default": "1",
+        "final": "3"
+      },
+      "CONFIG.PortAWidth": {
+        "default": "18",
+        "final": "16"
+      },
+      "CONFIG.PortBWidth": {
+        "default": "18",
+        "final": "16"
+      }
+    },
+    "resolved_hazards": [],
+    "unexpected_ports": []
+  },
+  "notes": [
+    "Non-default-only signed 16x16 full-precision multiplier; signed/full-width/no-CE defaults are captured in final properties.",
+    "Three-cycle latency and 2044 exact integer products were proven in XSim."
+  ],
+  "evidence": [
+    "E:/CODE_storage/FPGA/IP_test/05_multiplier/artifacts/analysis.json"
+  ]
+}

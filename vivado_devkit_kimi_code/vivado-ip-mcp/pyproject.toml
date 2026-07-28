@@ -1,0 +1,17 @@
+[project]
+name = "vivado-ip-mcp"
+version = "0.1.0"
+description = "MCP server and CLI for audited Vivado IP declaration"
+requires-python = ">=3.11"
+dependencies = ["mcp"]
+
+[project.scripts]
+vivado-ip-mcp = "vivado_ip_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+

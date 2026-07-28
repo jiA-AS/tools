@@ -1,0 +1,56 @@
+{
+  "name": "dds_compiler.lab1_programmable_sine_12bit",
+  "description": "DDS Compiler for Lab1 dual-sine DAC designs: 50 MHz clock, one programmable frequency channel, sine-only 12-bit output, 26-bit phase increment, no phase output.",
+  "vlnv": "xilinx.com:ip:dds_compiler:6.0",
+  "tested": {
+    "vivado": ["2023.2"],
+    "parts": ["xc7a100tfgg484-2"]
+  },
+  "intent_schema": {
+    "clock_rate_mhz": "number",
+    "sfdr_db": "number",
+    "frequency_resolution_hz": "number",
+    "phase_width": "integer",
+    "output_width": "integer"
+  },
+  "defaults": {
+    "clock_rate_mhz": 50,
+    "sfdr_db": 72,
+    "frequency_resolution_hz": 1,
+    "phase_width": 26,
+    "output_width": 12
+  },
+  "config_map": {
+    "clock_rate_mhz": "CONFIG.DDS_Clock_Rate",
+    "sfdr_db": "CONFIG.Spurious_Free_Dynamic_Range",
+    "frequency_resolution_hz": "CONFIG.Frequency_Resolution",
+    "phase_width": "CONFIG.Phase_Width",
+    "output_width": "CONFIG.Output_Width"
+  },
+  "fixed_config": {
+    "CONFIG.PartsPresent": "Phase_Generator_and_SIN_COS_LUT",
+    "CONFIG.Channels": "1",
+    "CONFIG.Mode_of_Operation": "Standard",
+    "CONFIG.Parameter_Entry": "System_Parameters",
+    "CONFIG.Phase_Increment": "Programmable",
+    "CONFIG.Phase_offset": "None",
+    "CONFIG.Output_Selection": "Sine",
+    "CONFIG.Memory_Type": "Auto",
+    "CONFIG.Optimization_Goal": "Auto",
+    "CONFIG.DSP48_Use": "Minimal",
+    "CONFIG.Has_Phase_Out": "false",
+    "CONFIG.DATA_Has_TLAST": "Not_Required",
+    "CONFIG.S_CONFIG_Sync_Mode": "On_Vector",
+    "CONFIG.Has_ARESETn": "false",
+    "CONFIG.Has_ACLKEN": "false"
+  },
+  "validation": {
+    "commands": ["create_ip", "set_property", "generate_target all", "check generated stub ports"],
+    "expected_files": ["<module>.xci", "<module>_stub.v"]
+  },
+  "pitfalls": [
+    "After create_ip, Vivado may default CONFIG.Has_Phase_Out to true; explicitly set it false for this recipe.",
+    "The config AXI-stream TDATA is 32 bits even though the effective phase increment is 26 bits; zero-extend frequency words in RTL.",
+    "The output data bus is 16 bits in the wrapper while configured sine width is 12 bits; consume the intended 12-bit sample field consistently."
+  ]
+}

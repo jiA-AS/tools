@@ -1,0 +1,139 @@
+{
+  "schema": "vivado-ip-recipe/v1",
+  "created_at": "2026-07-12T20:02:25",
+  "ip_name": "cordic",
+  "recipe_name": "hx7a75_iptest_translate24_scaled_radians",
+  "module_name": "cordic_translate_24",
+  "version": "6.0",
+  "status": "validated",
+  "config": {
+    "CONFIG.ARESETN": "true",
+    "CONFIG.Compensation_Scaling": "Embedded_Multiplier",
+    "CONFIG.Functional_Selection": "Translate",
+    "CONFIG.Input_Width": "24",
+    "CONFIG.Output_Width": "24",
+    "CONFIG.Phase_Format": "Scaled_Radians",
+    "CONFIG.Round_Mode": "Nearest_Even"
+  },
+  "defaults": {
+    "CONFIG.ACLKEN": "false",
+    "CONFIG.ACLK_INTF.FREQ_HZ": "1000000",
+    "CONFIG.ACLK_INTF.INSERT_VIP": "0",
+    "CONFIG.ARESETN": "false",
+    "CONFIG.ARESETN_INTF.INSERT_VIP": "0",
+    "CONFIG.Architectural_Configuration": "Parallel",
+    "CONFIG.Coarse_Rotation": "true",
+    "CONFIG.Compensation_Scaling": "No_Scale_Compensation",
+    "CONFIG.Component_Name": "probe_cordic",
+    "CONFIG.Data_Format": "SignedFraction",
+    "CONFIG.Functional_Selection": "Rotate",
+    "CONFIG.Input_Width": "16",
+    "CONFIG.Iterations": "0",
+    "CONFIG.M_AXIS_DOUT.INSERT_VIP": "0",
+    "CONFIG.Output_Width": "16",
+    "CONFIG.Phase_Format": "Radians",
+    "CONFIG.Pipelining_Mode": "Maximum",
+    "CONFIG.Precision": "0",
+    "CONFIG.Round_Mode": "Truncate",
+    "CONFIG.S_AXIS_CARTESIAN.INSERT_VIP": "0",
+    "CONFIG.S_AXIS_PHASE.INSERT_VIP": "0",
+    "CONFIG.cartesian_has_tlast": "false",
+    "CONFIG.cartesian_has_tuser": "false",
+    "CONFIG.cartesian_tuser_width": "1",
+    "CONFIG.flow_control": "NonBlocking",
+    "CONFIG.optimize_goal": "Performance",
+    "CONFIG.out_tlast_behv": "Null",
+    "CONFIG.out_tready": "false",
+    "CONFIG.phase_has_tlast": "false",
+    "CONFIG.phase_has_tuser": "false",
+    "CONFIG.phase_tuser_width": "1"
+  },
+  "final": {
+    "CONFIG.ACLKEN": "false",
+    "CONFIG.ACLK_INTF.FREQ_HZ": "1000000",
+    "CONFIG.ACLK_INTF.INSERT_VIP": "0",
+    "CONFIG.ARESETN": "true",
+    "CONFIG.ARESETN_INTF.INSERT_VIP": "0",
+    "CONFIG.Architectural_Configuration": "Parallel",
+    "CONFIG.Coarse_Rotation": "true",
+    "CONFIG.Compensation_Scaling": "Embedded_Multiplier",
+    "CONFIG.Component_Name": "cordic_translate_24",
+    "CONFIG.Data_Format": "SignedFraction",
+    "CONFIG.Functional_Selection": "Translate",
+    "CONFIG.Input_Width": "24",
+    "CONFIG.Iterations": "0",
+    "CONFIG.M_AXIS_DOUT.INSERT_VIP": "0",
+    "CONFIG.Output_Width": "24",
+    "CONFIG.Phase_Format": "Scaled_Radians",
+    "CONFIG.Pipelining_Mode": "Maximum",
+    "CONFIG.Precision": "0",
+    "CONFIG.Round_Mode": "Nearest_Even",
+    "CONFIG.S_AXIS_CARTESIAN.INSERT_VIP": "0",
+    "CONFIG.S_AXIS_PHASE.INSERT_VIP": "0",
+    "CONFIG.cartesian_has_tlast": "false",
+    "CONFIG.cartesian_has_tuser": "false",
+    "CONFIG.cartesian_tuser_width": "1",
+    "CONFIG.flow_control": "NonBlocking",
+    "CONFIG.optimize_goal": "Performance",
+    "CONFIG.out_tlast_behv": "Null",
+    "CONFIG.out_tready": "false",
+    "CONFIG.phase_has_tlast": "false",
+    "CONFIG.phase_has_tuser": "false",
+    "CONFIG.phase_tuser_width": "1"
+  },
+  "ports": [
+    "aclk",
+    "aresetn",
+    "m_axis_dout_tdata",
+    "m_axis_dout_tvalid",
+    "s_axis_cartesian_tdata",
+    "s_axis_cartesian_tvalid"
+  ],
+  "generated_files": [],
+  "audit": {
+    "status": "ok",
+    "changes": {
+      "CONFIG.ARESETN": {
+        "default": "false",
+        "final": "true"
+      },
+      "CONFIG.Compensation_Scaling": {
+        "default": "No_Scale_Compensation",
+        "final": "Embedded_Multiplier"
+      },
+      "CONFIG.Component_Name": {
+        "default": "probe_cordic",
+        "final": "cordic_translate_24"
+      },
+      "CONFIG.Functional_Selection": {
+        "default": "Rotate",
+        "final": "Translate"
+      },
+      "CONFIG.Input_Width": {
+        "default": "16",
+        "final": "24"
+      },
+      "CONFIG.Output_Width": {
+        "default": "16",
+        "final": "24"
+      },
+      "CONFIG.Phase_Format": {
+        "default": "Radians",
+        "final": "Scaled_Radians"
+      },
+      "CONFIG.Round_Mode": {
+        "default": "Truncate",
+        "final": "Nearest_Even"
+      }
+    },
+    "resolved_hazards": [],
+    "unexpected_ports": []
+  },
+  "notes": [
+    "Non-default-only 24-bit Cartesian-to-polar declaration; default parallel/max-pipeline/coarse-rotation behavior is captured in final properties.",
+    "All three DDS signal pairs matched hypot/atan2 golden results from actual quantized samples."
+  ],
+  "evidence": [
+    "E:/CODE_storage/FPGA/IP_test/07_cordic/artifacts/analysis.json"
+  ]
+}

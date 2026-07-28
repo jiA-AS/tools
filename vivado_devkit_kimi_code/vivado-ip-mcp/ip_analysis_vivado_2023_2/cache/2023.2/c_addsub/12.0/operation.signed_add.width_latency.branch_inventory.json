@@ -1,0 +1,312 @@
+{
+  "schema_version": 1,
+  "vivado_version": "2023.2",
+  "ip": {
+    "name": "c_addsub",
+    "version": "12.0",
+    "vlnv": "xilinx.com:ip:c_addsub:12.0",
+    "catalog_dir": "E:/NoSpaceProgram/Xilinx/Vivado/2023.2/data/ip/xilinx/c_addsub_v12_0"
+  },
+  "opened_branch": {
+    "path": "operation.signed_add.width_latency",
+    "intent": "Signed A plus signed B, with explicit input/output widths and manual latency",
+    "status": "opened"
+  },
+  "opened_paths": [
+    {
+      "path": "top",
+      "state": "opened",
+      "reason": "IP name, version, VLNV, catalog directory, and component.xml parameter list were inspected.",
+      "discovered_from": ["component.xml"]
+    },
+    {
+      "path": "operation.signed_add",
+      "state": "opened",
+      "reason": "Signed add is selected by A_Type=Signed, B_Type=Signed, and Add_Mode=Add.",
+      "discovered_from": ["component.xml"]
+    },
+    {
+      "path": "operation.signed_add.width_latency",
+      "state": "opened",
+      "reason": "A_Width, B_Width, Out_Width, Latency_Configuration, and Latency are the branch parameters.",
+      "discovered_from": ["component.xml"]
+    }
+  ],
+  "unopened_paths": [
+    {
+      "path": "operation.unsigned_add.width_latency",
+      "state": "adjacent_unopened",
+      "reason": "A_Type/B_Type can be Unsigned, but this branch remains signed.",
+      "discovered_from": ["component.xml"]
+    },
+    {
+      "path": "operation.signed_subtract.width_latency",
+      "state": "adjacent_unopened",
+      "reason": "Add_Mode can be Subtract, but this branch remains Add.",
+      "discovered_from": ["component.xml"]
+    },
+    {
+      "path": "operation.signed_add_subtract.width_latency",
+      "state": "adjacent_unopened",
+      "reason": "Add_Mode can be Add_Subtract, which may expose ADD operation control.",
+      "discovered_from": ["component.xml"]
+    },
+    {
+      "path": "operation.signed_add.constant_b",
+      "state": "adjacent_unopened",
+      "reason": "B_Constant and B_Value exist but are not part of this width/latency branch.",
+      "discovered_from": ["component.xml"]
+    },
+    {
+      "path": "operation.signed_add.optional_ports.ce_cin_cout",
+      "state": "adjacent_unopened",
+      "reason": "CE, C_In, and C_Out exist and affect ports, but are not opened in this branch.",
+      "discovered_from": ["component.xml"]
+    },
+    {
+      "path": "operation.signed_add.optional_ports.sync_controls",
+      "state": "adjacent_unopened",
+      "reason": "SCLR, SSET, SINIT, priority, and init-value controls exist but are not opened.",
+      "discovered_from": ["component.xml"]
+    },
+    {
+      "path": "operation.signed_add.optional_ports.bypass",
+      "state": "adjacent_unopened",
+      "reason": "Bypass and bypass priority controls exist but are not opened.",
+      "discovered_from": ["component.xml"]
+    },
+    {
+      "path": "implementation.fabric",
+      "state": "adjacent_unopened",
+      "reason": "Implementation default is Fabric, but implementation-specific behavior is not opened.",
+      "discovered_from": ["component.xml"]
+    },
+    {
+      "path": "implementation.dsp48",
+      "state": "adjacent_unopened",
+      "reason": "Implementation alternatives are not opened; legality can be part/family dependent.",
+      "discovered_from": ["component.xml"]
+    }
+  ],
+  "parameters": [
+    {
+      "config_key": "CONFIG.A_Type",
+      "name": "A_Type",
+      "display_name": null,
+      "default": "Signed",
+      "value_type": "enum",
+      "legal_values": ["Signed", "Unsigned"],
+      "range": null,
+      "gui_group": null,
+      "role": "selector",
+      "source": ["component.xml"],
+      "dependency": [],
+      "needs_probe": false,
+      "needs_validate": false,
+      "notes": ["Selects signed interpretation for operand A."]
+    },
+    {
+      "config_key": "CONFIG.B_Type",
+      "name": "B_Type",
+      "display_name": null,
+      "default": "Signed",
+      "value_type": "enum",
+      "legal_values": ["Signed", "Unsigned"],
+      "range": null,
+      "gui_group": null,
+      "role": "selector",
+      "source": ["component.xml"],
+      "dependency": [],
+      "needs_probe": false,
+      "needs_validate": false,
+      "notes": ["Selects signed interpretation for operand B."]
+    },
+    {
+      "config_key": "CONFIG.Add_Mode",
+      "name": "Add_Mode",
+      "display_name": null,
+      "default": "Add",
+      "value_type": "enum",
+      "legal_values": ["Add", "Subtract", "Add_Subtract"],
+      "range": null,
+      "gui_group": null,
+      "role": "selector",
+      "source": ["component.xml"],
+      "dependency": [],
+      "needs_probe": false,
+      "needs_validate": false,
+      "notes": ["Selects fixed add operation for this branch."]
+    },
+    {
+      "config_key": "CONFIG.Implementation",
+      "name": "Implementation",
+      "display_name": null,
+      "default": "Fabric",
+      "value_type": "enum",
+      "legal_values": null,
+      "range": null,
+      "gui_group": null,
+      "role": "selector",
+      "source": ["component.xml"],
+      "dependency": [],
+      "needs_probe": false,
+      "needs_validate": true,
+      "notes": ["Default is Fabric. Other implementation choices should be opened in the implementation branch before use."]
+    },
+    {
+      "config_key": "CONFIG.A_Width",
+      "name": "A_Width",
+      "display_name": null,
+      "default": "15",
+      "value_type": "integer",
+      "legal_values": null,
+      "range": {"min": 1, "max": 256, "unit": "bits"},
+      "gui_group": null,
+      "role": "branch_parameter",
+      "source": ["component.xml"],
+      "dependency": [{"on": "CONFIG.A_Type", "condition": "Signed or Unsigned"}],
+      "needs_probe": false,
+      "needs_validate": true,
+      "notes": ["Known-good local instance used 12."]
+    },
+    {
+      "config_key": "CONFIG.B_Width",
+      "name": "B_Width",
+      "display_name": null,
+      "default": "15",
+      "value_type": "integer",
+      "legal_values": null,
+      "range": {"min": 1, "max": 256, "unit": "bits"},
+      "gui_group": null,
+      "role": "branch_parameter",
+      "source": ["component.xml"],
+      "dependency": [{"on": "CONFIG.B_Type", "condition": "Signed or Unsigned"}],
+      "needs_probe": false,
+      "needs_validate": true,
+      "notes": ["Known-good local instance used 12."]
+    },
+    {
+      "config_key": "CONFIG.Out_Width",
+      "name": "Out_Width",
+      "display_name": null,
+      "default": "16",
+      "value_type": "integer",
+      "legal_values": null,
+      "range": {"min": 1, "max": 258, "unit": "bits"},
+      "gui_group": null,
+      "role": "branch_parameter",
+      "source": ["component.xml"],
+      "dependency": [{"on": "CONFIG.A_Width/CONFIG.B_Width", "condition": "chosen output width must match design intent"}],
+      "needs_probe": false,
+      "needs_validate": true,
+      "notes": ["Known-good local instance used 13 for 12-bit plus 12-bit signed add."]
+    },
+    {
+      "config_key": "CONFIG.Latency_Configuration",
+      "name": "Latency_Configuration",
+      "display_name": null,
+      "default": "Manual",
+      "value_type": "enum",
+      "legal_values": ["Automatic", "Manual"],
+      "range": null,
+      "gui_group": null,
+      "role": "branch_parameter",
+      "source": ["component.xml"],
+      "dependency": [],
+      "needs_probe": false,
+      "needs_validate": true,
+      "notes": ["Known-good local instance used Manual."]
+    },
+    {
+      "config_key": "CONFIG.Latency",
+      "name": "Latency",
+      "display_name": null,
+      "default": "1",
+      "value_type": "integer",
+      "legal_values": null,
+      "range": {"min": 0, "max": 258, "unit": "cycles"},
+      "gui_group": null,
+      "role": "branch_parameter",
+      "source": ["component.xml"],
+      "dependency": [{"on": "CONFIG.Latency_Configuration", "condition": "Manual"}],
+      "needs_probe": false,
+      "needs_validate": true,
+      "notes": ["Known-good local instance used 0 for combinational behavior."]
+    }
+  ],
+  "port_impact": [
+    {
+      "condition": "CONFIG.A_Width=N",
+      "expected_ports": ["A[N-1:0]"],
+      "optional_ports": [],
+      "needs_validate": true
+    },
+    {
+      "condition": "CONFIG.B_Width=N and CONFIG.B_Constant=false",
+      "expected_ports": ["B[N-1:0]"],
+      "optional_ports": [],
+      "needs_validate": true
+    },
+    {
+      "condition": "CONFIG.Out_Width=N",
+      "expected_ports": ["S[N-1:0]"],
+      "optional_ports": [],
+      "needs_validate": true
+    },
+    {
+      "condition": "CONFIG.Latency=0",
+      "expected_ports": [],
+      "optional_ports": ["CLK", "CE", "SCLR", "SSET", "SINIT"],
+      "needs_validate": true
+    }
+  ],
+  "declaration": {
+    "create_ip": "create_ip -name c_addsub -vendor xilinx.com -library ip -version 12.0 -module_name <module_name>",
+    "set_property_template": "set_property -dict [list CONFIG.A_Type {Signed} CONFIG.B_Type {Signed} CONFIG.Add_Mode {Add} CONFIG.A_Width {12} CONFIG.B_Width {12} CONFIG.Out_Width {13} CONFIG.Latency_Configuration {Manual} CONFIG.Latency {0}] [get_ips <module_name>]",
+    "minimal_config_keys": [
+      "CONFIG.A_Type",
+      "CONFIG.B_Type",
+      "CONFIG.Add_Mode",
+      "CONFIG.A_Width",
+      "CONFIG.B_Width",
+      "CONFIG.Out_Width",
+      "CONFIG.Latency_Configuration",
+      "CONFIG.Latency"
+    ],
+    "branch_config_keys": [
+      "CONFIG.A_Type",
+      "CONFIG.B_Type",
+      "CONFIG.Add_Mode",
+      "CONFIG.Implementation",
+      "CONFIG.A_Width",
+      "CONFIG.B_Width",
+      "CONFIG.Out_Width",
+      "CONFIG.Latency_Configuration",
+      "CONFIG.Latency"
+    ],
+    "forbidden_guess_keys": [
+      "CONFIG.viewChecksum",
+      "CONFIG.ASSOCIATED_BUSIF",
+      "CONFIG.ASSOCIATED_CLKEN",
+      "CONFIG.ASSOCIATED_RESET",
+      "CONFIG.POLARITY"
+    ]
+  },
+  "unknowns": [
+    {
+      "item": "Exact generated port list for Latency=0 versus Latency>0",
+      "reason": "Static metadata gives configuration parameters, but generated HDL ports must be checked by validate/probe.",
+      "resolve_by": "validate_config"
+    },
+    {
+      "item": "Full legal enum list for CONFIG.Implementation",
+      "reason": "The component metadata exposed the default and choice reference but not a decoded enum list through the current extractor.",
+      "resolve_by": "manual_doc_read"
+    },
+    {
+      "item": "Implementation-specific width and latency legality",
+      "reason": "DSP/fabric behavior may have additional constraints and belongs to an unopened implementation branch.",
+      "resolve_by": "validate_config"
+    }
+  ]
+}

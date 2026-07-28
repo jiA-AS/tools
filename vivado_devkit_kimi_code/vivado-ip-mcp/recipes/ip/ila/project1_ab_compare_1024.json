@@ -1,0 +1,111 @@
+{
+  "schema": "vivado-ip-recipe/v1",
+  "created_at": "2026-07-11T14:34:33",
+  "ip_name": "ila",
+  "recipe_name": "project1_ab_compare_1024",
+  "module_name": "ila_project1_ab",
+  "version": "6.2",
+  "status": "validated",
+  "config": {
+    "C_NUM_OF_PROBES": 5,
+    "C_PROBE0_WIDTH": 16,
+    "C_PROBE1_WIDTH": 16,
+    "C_PROBE2_WIDTH": 16,
+    "C_PROBE3_WIDTH": 7,
+    "C_PROBE4_WIDTH": 2,
+    "C_PROBE0_TYPE": 1,
+    "C_PROBE1_TYPE": 1,
+    "C_PROBE2_TYPE": 1,
+    "C_PROBE3_TYPE": 1,
+    "C_PROBE4_TYPE": 1,
+    "C_DATA_DEPTH": 1024,
+    "C_INPUT_PIPE_STAGES": 1,
+    "C_ADV_TRIGGER": "FALSE"
+  },
+  "defaults": {},
+  "final": {},
+  "ports": [
+    "clk",
+    "probe0[15:0]",
+    "probe1[15:0]",
+    "probe2[15:0]",
+    "probe3[6:0]",
+    "probe4[1:0]"
+  ],
+  "generated_files": [
+    "ila_project1_ab.xci"
+  ],
+  "audit": {
+    "status": "ok",
+    "changes": {
+      "C_ADV_TRIGGER": {
+        "default": null,
+        "final": "FALSE"
+      },
+      "C_DATA_DEPTH": {
+        "default": null,
+        "final": 1024
+      },
+      "C_INPUT_PIPE_STAGES": {
+        "default": null,
+        "final": 1
+      },
+      "C_NUM_OF_PROBES": {
+        "default": null,
+        "final": 5
+      },
+      "C_PROBE0_TYPE": {
+        "default": null,
+        "final": 1
+      },
+      "C_PROBE0_WIDTH": {
+        "default": null,
+        "final": 16
+      },
+      "C_PROBE1_TYPE": {
+        "default": null,
+        "final": 1
+      },
+      "C_PROBE1_WIDTH": {
+        "default": null,
+        "final": 16
+      },
+      "C_PROBE2_TYPE": {
+        "default": null,
+        "final": 1
+      },
+      "C_PROBE2_WIDTH": {
+        "default": null,
+        "final": 16
+      },
+      "C_PROBE3_TYPE": {
+        "default": null,
+        "final": 1
+      },
+      "C_PROBE3_WIDTH": {
+        "default": null,
+        "final": 7
+      },
+      "C_PROBE4_TYPE": {
+        "default": null,
+        "final": 1
+      },
+      "C_PROBE4_WIDTH": {
+        "default": null,
+        "final": 2
+      }
+    },
+    "resolved_hazards": [],
+    "unexpected_ports": []
+  },
+  "notes": [
+    "All probes are DATA-only to remove unused trigger comparators",
+    "One input pipeline stage for 200 MHz capture timing",
+    "probe0=A launch register; probe1=B launch register; probe2=LUT sample; probe3=LUT address; probe4={locked,mismatch}"
+  ],
+  "evidence": [
+    "Vivado 2023.2 IP Catalog: xilinx.com:ip:ila:6.2",
+    "Validated by vivado-ip MCP on xc7a75tfgg484-2",
+    "generate_target all completed successfully"
+  ]
+}

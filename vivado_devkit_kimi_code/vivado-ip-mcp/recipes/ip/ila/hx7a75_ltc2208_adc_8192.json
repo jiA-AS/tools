@@ -1,0 +1,114 @@
+{
+  "schema": "vivado-ip-recipe/v1",
+  "created_at": "2026-07-15T23:11:45",
+  "ip_name": "ila",
+  "recipe_name": "hx7a75_ltc2208_adc_8192",
+  "module_name": "ila_ltc2208_adc",
+  "version": "6.2",
+  "status": "validated",
+  "config": {
+    "CONFIG.C_NUM_OF_PROBES": "5",
+    "CONFIG.C_PROBE0_WIDTH": "16",
+    "CONFIG.C_PROBE1_WIDTH": "16",
+    "CONFIG.C_PROBE2_WIDTH": "1",
+    "CONFIG.C_PROBE3_WIDTH": "32",
+    "CONFIG.C_PROBE4_WIDTH": "1",
+    "CONFIG.C_PROBE0_TYPE": "0",
+    "CONFIG.C_PROBE1_TYPE": "1",
+    "CONFIG.C_PROBE2_TYPE": "0",
+    "CONFIG.C_PROBE3_TYPE": "1",
+    "CONFIG.C_PROBE4_TYPE": "1",
+    "CONFIG.C_DATA_DEPTH": "8192",
+    "CONFIG.C_INPUT_PIPE_STAGES": "1",
+    "CONFIG.C_ADV_TRIGGER": "FALSE"
+  },
+  "defaults": {},
+  "final": {},
+  "ports": [
+    "clk",
+    "probe0[15:0]",
+    "probe1[15:0]",
+    "probe2[0:0]",
+    "probe3[31:0]",
+    "probe4[0:0]"
+  ],
+  "generated_files": [
+    "ila_ltc2208_adc.xci"
+  ],
+  "audit": {
+    "status": "ok",
+    "changes": {
+      "CONFIG.C_ADV_TRIGGER": {
+        "default": null,
+        "final": "FALSE"
+      },
+      "CONFIG.C_DATA_DEPTH": {
+        "default": null,
+        "final": "8192"
+      },
+      "CONFIG.C_INPUT_PIPE_STAGES": {
+        "default": null,
+        "final": "1"
+      },
+      "CONFIG.C_NUM_OF_PROBES": {
+        "default": null,
+        "final": "5"
+      },
+      "CONFIG.C_PROBE0_TYPE": {
+        "default": null,
+        "final": "0"
+      },
+      "CONFIG.C_PROBE0_WIDTH": {
+        "default": null,
+        "final": "16"
+      },
+      "CONFIG.C_PROBE1_TYPE": {
+        "default": null,
+        "final": "1"
+      },
+      "CONFIG.C_PROBE1_WIDTH": {
+        "default": null,
+        "final": "16"
+      },
+      "CONFIG.C_PROBE2_TYPE": {
+        "default": null,
+        "final": "0"
+      },
+      "CONFIG.C_PROBE2_WIDTH": {
+        "default": null,
+        "final": "1"
+      },
+      "CONFIG.C_PROBE3_TYPE": {
+        "default": null,
+        "final": "1"
+      },
+      "CONFIG.C_PROBE3_WIDTH": {
+        "default": null,
+        "final": "32"
+      },
+      "CONFIG.C_PROBE4_TYPE": {
+        "default": null,
+        "final": "1"
+      },
+      "CONFIG.C_PROBE4_WIDTH": {
+        "default": null,
+        "final": "1"
+      }
+    },
+    "resolved_hazards": [],
+    "unexpected_ports": []
+  },
+  "notes": [
+    "ILA clock is the LTC2208 returned CLKOUTA after BUFG.",
+    "The Full-Rate CMOS V1.3 module MODE strap selects two-complement output and enables the duty-cycle stabilizer; RAND is disabled.",
+    "probe0 current signed ADC sample, probe1 previous sample, probe2 overflow, probe3 sample counter, probe4 capture-ready/clock-lock synchronized into ADC domain.",
+    "probe0 and probe2 retain basic trigger comparators; other probes are data-only.",
+    "8192 samples cover 63.015 us at 130 MS/s."
+  ],
+  "evidence": [
+    "Vivado 2023.2 IP Catalog xilinx.com:ip:ila:6.2",
+    "vivado-ip MCP validate_config succeeded on xc7a75tfgg484-2",
+    "LTC2208 module schematic SCH_LTC2208_Full-Rate_CMOS_V1.3.pdf page 2 confirms MODE=2/3VDD, LVDS=0, RAND=0",
+    "Generated ports: clk, probe0..probe4"
+  ]
+}

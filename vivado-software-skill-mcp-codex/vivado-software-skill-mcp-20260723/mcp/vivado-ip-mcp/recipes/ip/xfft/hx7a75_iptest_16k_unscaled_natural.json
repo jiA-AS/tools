@@ -1,0 +1,157 @@
+{
+  "schema": "vivado-ip-recipe/v1",
+  "created_at": "2026-07-12T20:02:25",
+  "ip_name": "xfft",
+  "recipe_name": "hx7a75_iptest_16k_unscaled_natural",
+  "module_name": "xfft_16k_unscaled",
+  "version": "9.1",
+  "status": "validated",
+  "config": {
+    "CONFIG.transform_length": "16384",
+    "CONFIG.implementation_options": "radix_4_burst_io",
+    "CONFIG.scaling_options": "unscaled",
+    "CONFIG.output_ordering": "natural_order",
+    "CONFIG.rounding_modes": "convergent_rounding",
+    "CONFIG.target_clock_frequency": "256",
+    "CONFIG.aresetn": "true"
+  },
+  "defaults": {
+    "CONFIG.ACLK_INTF.FREQ_HZ": "100000000",
+    "CONFIG.ACLK_INTF.INSERT_VIP": "0",
+    "CONFIG.ARESETN_INTF.INSERT_VIP": "0",
+    "CONFIG.Component_Name": "probe_xfft",
+    "CONFIG.M_AXIS_DATA.INSERT_VIP": "0",
+    "CONFIG.M_AXIS_STATUS.INSERT_VIP": "0",
+    "CONFIG.S_AXIS_CONFIG.INSERT_VIP": "0",
+    "CONFIG.S_AXIS_DATA.INSERT_VIP": "0",
+    "CONFIG.aclken": "false",
+    "CONFIG.aresetn": "false",
+    "CONFIG.butterfly_type": "use_luts",
+    "CONFIG.channels": "1",
+    "CONFIG.complex_mult_type": "use_mults_resources",
+    "CONFIG.cyclic_prefix_insertion": "false",
+    "CONFIG.data_format": "fixed_point",
+    "CONFIG.implementation_options": "automatically_select",
+    "CONFIG.input_width": "16",
+    "CONFIG.memory_options_data": "block_ram",
+    "CONFIG.memory_options_hybrid": "false",
+    "CONFIG.memory_options_phase_factors": "block_ram",
+    "CONFIG.memory_options_reorder": "block_ram",
+    "CONFIG.number_of_stages_using_block_ram_for_data_and_phase_factors": "0",
+    "CONFIG.output_ordering": "bit_reversed_order",
+    "CONFIG.ovflo": "false",
+    "CONFIG.phase_factor_width": "16",
+    "CONFIG.rounding_modes": "truncation",
+    "CONFIG.run_time_configurable_transform_length": "false",
+    "CONFIG.scaling_options": "scaled",
+    "CONFIG.target_clock_frequency": "250",
+    "CONFIG.target_data_throughput": "50",
+    "CONFIG.throttle_scheme": "nonrealtime",
+    "CONFIG.transform_length": "1024",
+    "CONFIG.xk_index": "false"
+  },
+  "final": {
+    "CONFIG.ACLK_INTF.FREQ_HZ": "100000000",
+    "CONFIG.ACLK_INTF.INSERT_VIP": "0",
+    "CONFIG.ARESETN_INTF.INSERT_VIP": "0",
+    "CONFIG.Component_Name": "xfft_16k_unscaled",
+    "CONFIG.M_AXIS_DATA.INSERT_VIP": "0",
+    "CONFIG.M_AXIS_STATUS.INSERT_VIP": "0",
+    "CONFIG.S_AXIS_CONFIG.INSERT_VIP": "0",
+    "CONFIG.S_AXIS_DATA.INSERT_VIP": "0",
+    "CONFIG.aclken": "false",
+    "CONFIG.aresetn": "true",
+    "CONFIG.butterfly_type": "use_luts",
+    "CONFIG.channels": "1",
+    "CONFIG.complex_mult_type": "use_mults_resources",
+    "CONFIG.cyclic_prefix_insertion": "false",
+    "CONFIG.data_format": "fixed_point",
+    "CONFIG.implementation_options": "radix_4_burst_io",
+    "CONFIG.input_width": "16",
+    "CONFIG.memory_options_data": "block_ram",
+    "CONFIG.memory_options_hybrid": "false",
+    "CONFIG.memory_options_phase_factors": "block_ram",
+    "CONFIG.memory_options_reorder": "block_ram",
+    "CONFIG.number_of_stages_using_block_ram_for_data_and_phase_factors": "0",
+    "CONFIG.output_ordering": "natural_order",
+    "CONFIG.ovflo": "false",
+    "CONFIG.phase_factor_width": "16",
+    "CONFIG.rounding_modes": "convergent_rounding",
+    "CONFIG.run_time_configurable_transform_length": "false",
+    "CONFIG.scaling_options": "unscaled",
+    "CONFIG.target_clock_frequency": "256",
+    "CONFIG.target_data_throughput": "50",
+    "CONFIG.throttle_scheme": "nonrealtime",
+    "CONFIG.transform_length": "16384",
+    "CONFIG.xk_index": "false"
+  },
+  "ports": [
+    "aclk",
+    "aresetn",
+    "event_data_in_channel_halt",
+    "event_data_out_channel_halt",
+    "event_frame_started",
+    "event_status_channel_halt",
+    "event_tlast_missing",
+    "event_tlast_unexpected",
+    "m_axis_data_tdata",
+    "m_axis_data_tlast",
+    "m_axis_data_tready",
+    "m_axis_data_tvalid",
+    "s_axis_config_tdata",
+    "s_axis_config_tready",
+    "s_axis_config_tvalid",
+    "s_axis_data_tdata",
+    "s_axis_data_tlast",
+    "s_axis_data_tready",
+    "s_axis_data_tvalid"
+  ],
+  "generated_files": [],
+  "audit": {
+    "status": "ok",
+    "changes": {
+      "CONFIG.Component_Name": {
+        "default": "probe_xfft",
+        "final": "xfft_16k_unscaled"
+      },
+      "CONFIG.aresetn": {
+        "default": "false",
+        "final": "true"
+      },
+      "CONFIG.implementation_options": {
+        "default": "automatically_select",
+        "final": "radix_4_burst_io"
+      },
+      "CONFIG.output_ordering": {
+        "default": "bit_reversed_order",
+        "final": "natural_order"
+      },
+      "CONFIG.rounding_modes": {
+        "default": "truncation",
+        "final": "convergent_rounding"
+      },
+      "CONFIG.scaling_options": {
+        "default": "scaled",
+        "final": "unscaled"
+      },
+      "CONFIG.target_clock_frequency": {
+        "default": "250",
+        "final": "256"
+      },
+      "CONFIG.transform_length": {
+        "default": "1024",
+        "final": "16384"
+      }
+    },
+    "resolved_hazards": [],
+    "unexpected_ports": []
+  },
+  "notes": [
+    "Non-default-only 16K fixed-point FFT declaration; default 16-bit input and phase-factor widths are preserved in final properties.",
+    "Ignored target_data_throughput is deliberately absent.",
+    "AXI/TLAST/events passed and XSim spectrum matched NumPy."
+  ],
+  "evidence": [
+    "E:/CODE_storage/FPGA/IP_test/04_fft/reports/analysis.json"
+  ]
+}

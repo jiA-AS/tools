@@ -1,0 +1,677 @@
+﻿{
+    "package":  "vivado-software-skill-mcp-20260723",
+    "generated":  "2026-07-23",
+    "file_count":  134,
+    "files":  [
+                  {
+                      "path":  "config/config.example.toml",
+                      "size":  232,
+                      "sha256":  "5c8e54b859534a88ac0e19b46719aaceba30a06c18857879c964d4f488d9520c"
+                  },
+                  {
+                      "path":  "DEPLOY.md",
+                      "size":  3190,
+                      "sha256":  "f71bf8fa7e7ed5dd94f3d9a451b22d12f8757c9464ac0c5e53572fe8f636fbba"
+                  },
+                  {
+                      "path":  "install.ps1",
+                      "size":  1832,
+                      "sha256":  "75ea946d1be6f784d9362485f820139d345015bd38dc7058b00ee02922a08bbb"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/.gitignore",
+                      "size":  41,
+                      "sha256":  "4dc36639017b5c180055eaa562f18f8da91cd94ca34637c722b40743b8c2a3aa"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/docs/agent_routing.md",
+                      "size":  2190,
+                      "sha256":  "58281548bf3d4de56687f26e5b1b2405bb50b127397b08a28de0a5d1a12f38eb"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/docs/current_state.md",
+                      "size":  2521,
+                      "sha256":  "555473d0938cb7a4c98dd039e752c4ecba54817095b79f56898bf4a99f79b4d7"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/docs/ip_recipe_flow.md",
+                      "size":  5043,
+                      "sha256":  "983a2728b043043cd115d3edbb9425d4216a720958d1fc2315a618dfcf0040e4"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/docs/regression.md",
+                      "size":  1222,
+                      "sha256":  "3494bb8e9e59751ff93bd04d470f4a01cdba81243f2cb560103891a4e501669e"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/docs/safety.md",
+                      "size":  1113,
+                      "sha256":  "867e61e1d26299493e55daf0827d4efd5630b61af48699b8963d19687cab0d5f"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/docs/tool_contracts.md",
+                      "size":  4785,
+                      "sha256":  "44749a8c07a107c65bd07d60691a46761c9a7e0e7748dac1b71467682f5b48a7"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/docs/vio.md",
+                      "size":  1155,
+                      "sha256":  "2b8eeae6aed358efba9b8413c3d8eec7fef796908836d3aabbc71dfdf44b45e3"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/ip_analysis_vivado_2023_2/branch_inventory_schema.json",
+                      "size":  5996,
+                      "sha256":  "93cfe54af8739ca318f3d78ca97d94338de5ce8d7997d6ccecd57836028f5162"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/ip_analysis_vivado_2023_2/cache/.gitkeep",
+                      "size":  1,
+                      "sha256":  "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/ip_analysis_vivado_2023_2/cache/2023.2/c_addsub/12.0/operation.signed_add.width_latency.branch_inventory.json",
+                      "size":  10488,
+                      "sha256":  "fb1d939f85e396459c7ea7bc074530ddb6f8528b87c4af0afb4d8cd1853017a8"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/ip_analysis_vivado_2023_2/cache/2023.2/fir_compiler/7.2/schema.gui_params.json",
+                      "size":  41354,
+                      "sha256":  "587477da07ef9891fba09732455e2b3ff046e3caf9e28453abf57cfa325a2465"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/ip_analysis_vivado_2023_2/cache/2023.2/xfft/9.1/schema.gui_params.json",
+                      "size":  15732,
+                      "sha256":  "4ab430099db15959e88dc99c25fc571ff7cc6f463284daf54de654a6d1f93760"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/ip_analysis_vivado_2023_2/cache/known_good_xci_answers.json",
+                      "size":  3528382,
+                      "sha256":  "6422b6a600e8e13a552e6206c6e305974d279a74261619278025cf7896d9776d"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/ip_analysis_vivado_2023_2/candidate_ip_list.md",
+                      "size":  4167,
+                      "sha256":  "13959bede9ba5f352dae178991ed1e53d2c0987512d2304141fe2c8dd3d006c7"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/ip_analysis_vivado_2023_2/clock_dsp_prompt_lessons.md",
+                      "size":  2952,
+                      "sha256":  "fc961a8f508b5f9dfec5bc5969591c98d1a54534ea68e4c7a82d7a0601aa8829"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/ip_analysis_vivado_2023_2/execution_plan.md",
+                      "size":  2001,
+                      "sha256":  "ce9527dfa6ecb22109ee20bd8407a365c3b215349d3e13a8b096a07b32daf7ff"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/ip_analysis_vivado_2023_2/ip_discovery_objective.md",
+                      "size":  7513,
+                      "sha256":  "4f5cd95629f05ee8e1b519146d6576c1480bf7ce0c81e1ff0b0190484ba3dd89"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/ip_analysis_vivado_2023_2/ip_tiers.md",
+                      "size":  1863,
+                      "sha256":  "dbc772a8bcda6bcf30b56127afaac68304e51c38ec71c13115577531cd522493"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/ip_analysis_vivado_2023_2/local_answer_regression.md",
+                      "size":  7080,
+                      "sha256":  "3441ac7425237b3aa719852fa4ff818c7664f385985e4512c456992ebda64eee"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/ip_analysis_vivado_2023_2/prompt_flywheel.md",
+                      "size":  3390,
+                      "sha256":  "a33b019172c1eb3099bcc71de696543a6e1b273f03ce8e762f7f8dcb664b7198"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/ip_analysis_vivado_2023_2/prompt_lessons.md",
+                      "size":  3674,
+                      "sha256":  "205aabfe93a91fbc96496813a0fa27f4eff55e470881386eba942415e68fc281"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/ip_analysis_vivado_2023_2/README.md",
+                      "size":  1592,
+                      "sha256":  "2f907f2ff8d3fc772f652bf581e428e9ea5a89c971efd6f6b08e3307403687e8"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/ip_analysis_vivado_2023_2/reports/.gitkeep",
+                      "size":  1,
+                      "sha256":  "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/ip_analysis_vivado_2023_2/reports/get_ipdefs_schema_test.md",
+                      "size":  2827,
+                      "sha256":  "c06b7daa70504942903a104de5e6820aa9d0ca07fc69751fcf497ff4c455062a"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/ip_analysis_vivado_2023_2/reports/project_probe_c_addsub.md",
+                      "size":  4104,
+                      "sha256":  "8f9a3a0d6bd7cbcead53c7e8c361552bdafd507b3e059f9d128bc56c4de96798"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/ip_analysis_vivado_2023_2/reports/project_probe_clk_wiz.md",
+                      "size":  4230,
+                      "sha256":  "03e3eeac08f9b47a3fcfafda3337c1f2b0dec0f3559e88754e88ea187ab6fcef"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/ip_analysis_vivado_2023_2/reports/prompt_round1_c_addsub_review.md",
+                      "size":  3857,
+                      "sha256":  "057943824e3f6d621ef2475845e46b1173f19b20efeac65f4ef9999c30c633f2"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/ip_analysis_vivado_2023_2/reports/report_property_dict_test.md",
+                      "size":  2561,
+                      "sha256":  "f2deca179f9368b55c2bdeb8eeaecc5ecb7cdb0d6dcf64d429669d16fbfcc442"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/ip_analysis_vivado_2023_2/reports/workflow_probe_report.md",
+                      "size":  7302,
+                      "sha256":  "175c60bfab60ac06513dffbefd91edc6addcd631d9a62b67fbfc180b9fa6e7b6"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/ip_analysis_vivado_2023_2/reports/xfft_fir_hilbert_probe.md",
+                      "size":  5730,
+                      "sha256":  "9ca322e57ceb4a1b5e095b4eff2a6c013953bdcaa5f360d51249100d72a02ee0"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/ip_analysis_vivado_2023_2/review_template.md",
+                      "size":  1672,
+                      "sha256":  "a97ce1b3a70b80663148944cdf7f0c9787ea75844320a3102da413bd1c746f07"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/ip_analysis_vivado_2023_2/scripts/run_c_addsub_project_probe.tcl",
+                      "size":  2096,
+                      "sha256":  "c52f5ba040ac112c7cfc30e31c9668ee56230bbd1c9d943858ceeebab8a4ae5d"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/ip_analysis_vivado_2023_2/scripts/run_clk_wiz_project_probe.tcl",
+                      "size":  2749,
+                      "sha256":  "8f679587d242b692bcd4c07e396142aaf02631add6dfcc993533da0c1434a15e"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/ip_analysis_vivado_2023_2/scripts/run_xfft_fir_hilbert_probe.tcl",
+                      "size":  4081,
+                      "sha256":  "657283b078a3947d243e106c586b3b56149a26df42e4c2de1b6626bad2ea55a0"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/ip_analysis_vivado_2023_2/scripts/test_get_ipdefs_schema.tcl",
+                      "size":  1449,
+                      "sha256":  "055615f8b6f02fa7f584f3356fc30078a4a6ff107927b478f47dab8b6e999a16"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/ip_analysis_vivado_2023_2/scripts/test_report_property_vs_dict.tcl",
+                      "size":  2770,
+                      "sha256":  "a8f9a25aa7e4ad5183f0d811cbdd2f737227b5d5fe5f8dbb7c2fb4acf84a3024"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/ip_analysis_vivado_2023_2/subagent_prompt_v1.md",
+                      "size":  7220,
+                      "sha256":  "d3228812ea8afb047a207991969bd45aec9ed8c9416874f57ba57b4baa218810"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/ip_analysis_vivado_2023_2/subagent_prompt_v1_1_addendum.md",
+                      "size":  1937,
+                      "sha256":  "f6cc0abba58d79f9e619d640617dd72b483f09ed252dec5bcde774f5f77143cc"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/ip_analysis_vivado_2023_2/tcl_dict_first_prompt.md",
+                      "size":  4688,
+                      "sha256":  "db2d787cbbf04b3136b0e17a2440977a0f760bc10ffca7013f198b70a76e7ce4"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/pyproject.toml",
+                      "size":  369,
+                      "sha256":  "6ffd29cf3ee295b2c8103bcbba959aa03994582c97f70849260a35e45fe7eea4"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/README.md",
+                      "size":  6329,
+                      "sha256":  "3129fcf83f7e65d65e8ee3fe58ea9f9333dff6def93a3c62eab7f42645ed7536"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/recipes/ip/cic_compiler/hx7a75_iptest_decim4_n3_m1_16to22.json",
+                      "size":  4555,
+                      "sha256":  "051e00597eee6d6980334ff6f92764c7b1976886670ccca95b7e076bcfb58115"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/recipes/ip/clk_wiz/hx7a75_iptest_5out_256m_aux.json",
+                      "size":  27165,
+                      "sha256":  "a6d207c963183796872d6e45cb3ff61750102b885d206c18ab77e8d3105b4f8e"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/recipes/ip/clk_wiz/hx7a75_ltc2208_130m.json",
+                      "size":  1329,
+                      "sha256":  "bc7fc86398501b5d350dc99ff06c5f4dbb5c549c471e08a0c8fc42f1a63f2321"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/recipes/ip/cordic/hx7a75_iptest_translate24_scaled_radians.json",
+                      "size":  4564,
+                      "sha256":  "606900798bf763246be2c5de265dcaa94fdcf95206476e0e0197308b2d3df1a9"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/recipes/ip/dds_compiler/hx7a75_iptest_fs256_100m_0deg.json",
+                      "size":  10585,
+                      "sha256":  "325e052265b9be545e1aea8baf1d462b3fb2c00dfe09c72a9028384345952e90"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/recipes/ip/dds_compiler/hx7a75_iptest_fs256_100m_180deg.json",
+                      "size":  10593,
+                      "sha256":  "86b3cad215eb670ff6a419113d54c3f9b91ecc37a68442fdfb8e8eed2719767f"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/recipes/ip/dds_compiler/hx7a75_iptest_fs256_12p3m_0deg.json",
+                      "size":  10589,
+                      "sha256":  "255dd8e9eefffb96b05bf05165c2d71d5df2e55f6149968b71f23cf8981f96db"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/recipes/ip/dds_compiler/hx7a75_iptest_fs256_50m_0deg.json",
+                      "size":  10581,
+                      "sha256":  "bb78c4f2cfe0484036db0564699bf65050974190ea3a1acd65502d908bbff175"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/recipes/ip/dds_compiler/hx7a75_iptest_fs256_50m_180deg.json",
+                      "size":  10588,
+                      "sha256":  "15fe4bbeac4ef4b2a64b29c198a5dff78a5bd98afbdd3b82477557268c346cd8"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/recipes/ip/dds_compiler/hx7a75_iptest_fs256_50m_90deg.json",
+                      "size":  10584,
+                      "sha256":  "422eceb5445187526b71f090ae19e1b15cca3eb3b7f695fed7c6678743dfef40"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/recipes/ip/fifo_generator/hx7a75_ltc2208_cdc_17x1024_fwft.json",
+                      "size":  2657,
+                      "sha256":  "5c5f75ebaccdd769e085d3096309de16ee71d475d55153afb794d7c1287edc10"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/recipes/ip/fir_compiler/hilbert_23tap_16bit_static.json",
+                      "size":  4310,
+                      "sha256":  "d55b9cac57af6286559cf0919e143b085ae384f90a6cff33274afe8c8704e6bf"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/recipes/ip/fir_compiler/hx7a75_iptest_bp129_fs256_q16.json",
+                      "size":  11160,
+                      "sha256":  "21f91e77de6a637c7a1fc1ce42a76fb3cf6f4fe2d0d844989699e554056b4f04"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/recipes/ip/fir_compiler/hx7a75_iptest_hp129_fs256_q16.json",
+                      "size":  11235,
+                      "sha256":  "7857e382455292dfae2da7001cf15bd1590d32e09616a4a6daee47cb1380d5b9"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/recipes/ip/fir_compiler/hx7a75_iptest_lp129_fs256_q16.json",
+                      "size":  11195,
+                      "sha256":  "e86408ee57600e0f811598572d41c60277469e434d9c07078ca18f7b8d2dbe63"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/recipes/ip/ila/hx7a75_ltc2208_adc_8192.json",
+                      "size":  3105,
+                      "sha256":  "b930fd33f78635e09131de5c70ecfeb0db53a9ddb195f451fd3dd7a11ec69193"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/recipes/ip/ila/project1_ab_compare_1024.json",
+                      "size":  2491,
+                      "sha256":  "91dd20a8027c3b6568c76b425422d9037d19cf64955c704879d32c463caa3eb3"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/recipes/ip/mult_gen/hx7a75_iptest_signed16x16_full32.json",
+                      "size":  3316,
+                      "sha256":  "dd5d27d786943f283d466b62e4f6c224e119aa1cf51685527144ff2f4b735882"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/recipes/ip/selectio_wiz/hx7a75_ltc2208_data16_sdr_rising.json",
+                      "size":  2563,
+                      "sha256":  "a8840633a5cf93d822f90f7e1a0f067bfce07b300f2d2c7ccfeb7595de8d7cc5"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/recipes/ip/vio/hx7a75a-ip-test-2in-2out.json",
+                      "size":  3263,
+                      "sha256":  "9009fd616466e67d0c5c26cb146979287aedce4d3cd99c06d32dc5a43cb8db07"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/recipes/ip/vio/hx7a75a-pe4302-standalone-control.json",
+                      "size":  2096,
+                      "sha256":  "ac8bce2c833ca2bbe09fe9adc2e29f7e27c60c6c87b90bdba8b940357ab090b7"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/recipes/ip/vio/hx7a75a-wireless-runtime-pe4302.json",
+                      "size":  2129,
+                      "sha256":  "0757be3a2b41bf45e1f428a1635ea8512645f15456a536605e9d9330c90b8cca"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/recipes/ip/xfft/fixed_1024_stream_16bit_natural_order.json",
+                      "size":  3517,
+                      "sha256":  "ce12a97f1fcf796ae3dac6a1a7c93c3ed874ba92d120591bd1e4019d46429edb"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/recipes/ip/xfft/fixed_256_stream_16bit_natural_order_64m.json",
+                      "size":  4889,
+                      "sha256":  "30bf6c0060d08f6c7396662a3f92bad545eadc9aec15dad08e2b781681e390b1"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/recipes/ip/xfft/hx7a75_iptest_16k_unscaled_natural.json",
+                      "size":  5396,
+                      "sha256":  "780191da35cf65d9e0c8b568e045ae68f595f3c269aaf154c8deeeadf0c655a3"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/scripts/extract_used_xci_answers.py",
+                      "size":  2778,
+                      "sha256":  "a0cdd2f77654bc86ce6e84b4061c7f6c312a15900b45add6b27d48c561a657b0"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/scripts/local_regression.py",
+                      "size":  5711,
+                      "sha256":  "75d7ac82426fd69514da8c2c0e445a19bdd40b4ec6776d73eb15afc15a1b7ff5"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/src/vivado_ip_mcp/__init__.py",
+                      "size":  90,
+                      "sha256":  "f8ffea18af7b1c23fe0287e1475068e5be930c65e64fb32c50bf06bdb604bb0c"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/src/vivado_ip_mcp/build_flow.py",
+                      "size":  5657,
+                      "sha256":  "682e9b0b5226d87c6107dc194fce3f3610d30c5bde1794f6ab2928db2129a5ca"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/src/vivado_ip_mcp/core.py",
+                      "size":  16265,
+                      "sha256":  "5dd7309f90115a1d2092758a71a47fca2a69de12971621487e48f24f34fd20b5"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/src/vivado_ip_mcp/diagnostics.py",
+                      "size":  1046,
+                      "sha256":  "c775084d9d06e59fb4ae5078071fc79da3b5e1f24a6013a1a5fa1feda2fae20e"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/src/vivado_ip_mcp/hardware_flow.py",
+                      "size":  7208,
+                      "sha256":  "ea9ddaec407ee767369d130a03768f4ab1c3c47f1eee00992a6ae8645385f4e1"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/src/vivado_ip_mcp/ila_flow.py",
+                      "size":  8258,
+                      "sha256":  "a23935de815d2f8957160f75fc3fb3eebaa1649dde0c97fe390b620516ce7d14"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/src/vivado_ip_mcp/ip_recipe.py",
+                      "size":  8167,
+                      "sha256":  "962304af4e4c0659b924ecadafc99873de6b662d07bc078c459b9f7a542e300c"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/src/vivado_ip_mcp/models.py",
+                      "size":  963,
+                      "sha256":  "be4ac31a9e49c5d6c3d7f457c2ae5d7f0764f6f79fc3f24928c8033adab9bcc2"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/src/vivado_ip_mcp/paths.py",
+                      "size":  1518,
+                      "sha256":  "7afce29e70926891682beb8a257be8441ba2d709dfb114fd4c4bf0b6ff02bdbb"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/src/vivado_ip_mcp/project_status.py",
+                      "size":  5239,
+                      "sha256":  "9a8c8b8e11a368758af9c81188b964ef472f73440ea86d5be5f0fe67add59253"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/src/vivado_ip_mcp/report_parser.py",
+                      "size":  8803,
+                      "sha256":  "4433e627d84ce055ca130f53fdff577a247cb161b4c360d3b5bbb3208828a2d7"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/src/vivado_ip_mcp/server.py",
+                      "size":  26186,
+                      "sha256":  "a951fd8cf9c52a8a2bb6f3244992628a714e6c76b5d98064aa3cb5fff2899b01"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/src/vivado_ip_mcp/tcl_runner.py",
+                      "size":  6680,
+                      "sha256":  "422eb742fbeb827c14935e11c65ca8f3812d43b90661368f78ddb9c3551df17b"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/src/vivado_ip_mcp/vio_flow.py",
+                      "size":  5976,
+                      "sha256":  "719922a9d6344585f226ac58c64a93c7585a66dde30272478cd9340a9b231ab8"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/tests/fixtures/rom_config.json",
+                      "size":  86,
+                      "sha256":  "08bd480be86ec680d8204d2b9316d9de6e2d88667557e8d3509a9fb9cb5839f2"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/tests/fixtures/sample_ila.csv",
+                      "size":  55,
+                      "sha256":  "8c0c1c4750ad2558a89adb05ac04db843d4b3d32790b1151f78ac073a955cd63"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/tests/fixtures/sample_vio.txt",
+                      "size":  37,
+                      "sha256":  "0bfb5cae717336dbb78ddf4e85ce937885be273b42c87bcf48a1ce6bac3ef02e"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/tests/test_hardware_ila.py",
+                      "size":  1460,
+                      "sha256":  "bfa398e635e8607c13c44c4a997d971bcc0b3b6b776a0d9d58a9b9d57de53817"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/tests/test_ip_recipe.py",
+                      "size":  1819,
+                      "sha256":  "d092b3b26ce01e821bbd90039c76247269cedcb0c78780314b311c4fb21bd2d4"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/tests/test_report_parser.py",
+                      "size":  3594,
+                      "sha256":  "e9e85c72eca6783765a45c9108c549912244a7079343b3b5cc1e852c080f5a38"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/tests/test_runner_and_recipe.py",
+                      "size":  2464,
+                      "sha256":  "60b08ca10e0ec3b2919806e65a044d3d0a4389ac0d3e9c61e7c9a93e2f219613"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/tests/test_vio_flow.py",
+                      "size":  583,
+                      "sha256":  "04152ae31272aaf921dcd50b2c1faa12c97d43e26c59d9d3fb57c2d46ec7ca04"
+                  },
+                  {
+                      "path":  "mcp/vivado-ip-mcp/vivado_ip_mcp.py",
+                      "size":  341,
+                      "sha256":  "b37b2a961a3862c7b521b0d78234e698eeba54930f61b16e5c4013fd7e039ac4"
+                  },
+                  {
+                      "path":  "skills/hx7a75a-artix7-toolchain/agents/openai.yaml",
+                      "size":  221,
+                      "sha256":  "7466b29853cb9c7a62e585f04f8f4e575a59976c510e5c8f90d9f458a2eb5fd8"
+                  },
+                  {
+                      "path":  "skills/hx7a75a-artix7-toolchain/assets/st7789/st7789_spi_lcd.v",
+                      "size":  42206,
+                      "sha256":  "f4e4127fcd4a00e03f920d4982cfe5f7dd9442f7b98054cc08c6cff751ab8ced"
+                  },
+                  {
+                      "path":  "skills/hx7a75a-artix7-toolchain/references/00-local/vivado-2023-2.md",
+                      "size":  570,
+                      "sha256":  "97be92fb0538b55c98b99e8096a4cb77e5096dca8c1a12abdbbfba60b11d70d9"
+                  },
+                  {
+                      "path":  "skills/hx7a75a-artix7-toolchain/references/01-project/ip-declaration-flow.md",
+                      "size":  1347,
+                      "sha256":  "90db22a60ff601bc93947acbf25b1c2339657532359eeb127ae889145e3dad03"
+                  },
+                  {
+                      "path":  "skills/hx7a75a-artix7-toolchain/references/01-project/parallel-development-policy.md",
+                      "size":  1166,
+                      "sha256":  "d5cb290be4790cb9af4f53ca9f775b0a73061a17700362d6c83dab1825359ba6"
+                  },
+                  {
+                      "path":  "skills/hx7a75a-artix7-toolchain/references/01-project/project-policy.md",
+                      "size":  915,
+                      "sha256":  "efe63ee03e39a4557cfa0903e9f98e31f0bf7ad135a35b06ea4cb08ce6d24155"
+                  },
+                  {
+                      "path":  "skills/hx7a75a-artix7-toolchain/references/02-routes/ddr3-mig-probe.md",
+                      "size":  1930,
+                      "sha256":  "0280c16ccf1afbff6c12ea671db99caa9f16faa0ac8067cae8d5fa4f85861c93"
+                  },
+                  {
+                      "path":  "skills/hx7a75a-artix7-toolchain/references/02-routes/key-switch-led.md",
+                      "size":  1135,
+                      "sha256":  "3983911f729495ef4d5cf9e7ada1590487ae0b77c6ab58556196553d400c8297"
+                  },
+                  {
+                      "path":  "skills/hx7a75a-artix7-toolchain/references/02-routes/led-min.md",
+                      "size":  1095,
+                      "sha256":  "19af2b315da88fcb55a9f5bc76379ad27abf9f6279ea365c09295dcd3b03e21d"
+                  },
+                  {
+                      "path":  "skills/hx7a75a-artix7-toolchain/references/02-routes/seg7-scan.md",
+                      "size":  1168,
+                      "sha256":  "17addd4614b238679ebd02382687585913fa8f6caea871468b04138224e61c88"
+                  },
+                  {
+                      "path":  "skills/hx7a75a-artix7-toolchain/references/02-routes/st7789-status-lcd.md",
+                      "size":  2354,
+                      "sha256":  "31b8f21d1632d18408b16f6d6110acd1af2ce8711839f5d84bdff87f22115764"
+                  },
+                  {
+                      "path":  "skills/hx7a75a-artix7-toolchain/SKILL.md",
+                      "size":  2473,
+                      "sha256":  "5184b8b9e8b8246c245eca2c22091985a3a93f19dd3143449dd04657706a48ee"
+                  },
+                  {
+                      "path":  "skills/vivado-hardware-fastflow/agents/openai.yaml",
+                      "size":  236,
+                      "sha256":  "bf208e0bb64a325d87ef3a9acb4bfa90e89bcb4696a9b83f592f178a73fc179a"
+                  },
+                  {
+                      "path":  "skills/vivado-hardware-fastflow/ip_recipes/blk_mem_gen.single_port_rom.json",
+                      "size":  1343,
+                      "sha256":  "9cb49bdcb9fb064fecb96614553caf6a0e330b170d3b3ecc8207af8da523f635"
+                  },
+                  {
+                      "path":  "skills/vivado-hardware-fastflow/ip_recipes/clk_wiz.lab1_dual_output_50m_100m_180.json",
+                      "size":  2069,
+                      "sha256":  "56be2448f701d5c8a52cd688ebc8c9333453e5d52ede4e322d812e93154bb2aa"
+                  },
+                  {
+                      "path":  "skills/vivado-hardware-fastflow/ip_recipes/dds_compiler.lab1_programmable_sine_12bit.json",
+                      "size":  2194,
+                      "sha256":  "33662171ad6abac3eabfbedef0002e81c82836b46de29e9e8eeb49c5ae1d55e4"
+                  },
+                  {
+                      "path":  "skills/vivado-hardware-fastflow/ip_recipes/ila.native_2probe_12bit_1024.json",
+                      "size":  1539,
+                      "sha256":  "b1d84d29715226c7cb6fc6b84871c718454bbef76a806258de2b8299abda2127"
+                  },
+                  {
+                      "path":  "skills/vivado-hardware-fastflow/ip_recipes/selectio_wiz.dac5662_ddr_clock_forward.json",
+                      "size":  1688,
+                      "sha256":  "22008ead732aae0808ad0e0ad4daf30b33b81ae0a6f31f5e6fb8afe666cbbba9"
+                  },
+                  {
+                      "path":  "skills/vivado-hardware-fastflow/references/artifacts.md",
+                      "size":  848,
+                      "sha256":  "ac9f06f5638b55b9e8c70b167021571446d897b391542a53a88ddbc4247c6445"
+                  },
+                  {
+                      "path":  "skills/vivado-hardware-fastflow/references/board_profiles.md",
+                      "size":  1988,
+                      "sha256":  "e075433950ee61443c99c6c1a55feb6b2c09af222967d69988d589ae062c5a26"
+                  },
+                  {
+                      "path":  "skills/vivado-hardware-fastflow/references/handoff_schema.md",
+                      "size":  1490,
+                      "sha256":  "c160f73f408edb4b0859b64da2252bc3a060ae960b9245e1e474dbe4fe595a51"
+                  },
+                  {
+                      "path":  "skills/vivado-hardware-fastflow/references/ip_flow.md",
+                      "size":  7857,
+                      "sha256":  "c0100b990caa8271fef2cfec8e2172e79e04c1f321ef7c8ad21161c384087d79"
+                  },
+                  {
+                      "path":  "skills/vivado-hardware-fastflow/references/project_discipline.md",
+                      "size":  3002,
+                      "sha256":  "57d2850d3bc0e3f40bd7cc7ea570631903890563abe90e10c657d1c253986d14"
+                  },
+                  {
+                      "path":  "skills/vivado-hardware-fastflow/references/routing.md",
+                      "size":  1516,
+                      "sha256":  "3db8543db88e7d2e45dab31e23a68391f4e431158885ad22d692ea385a603967"
+                  },
+                  {
+                      "path":  "skills/vivado-hardware-fastflow/references/tcl_feasibility.md",
+                      "size":  2102,
+                      "sha256":  "64cecd390c984888d1706486a0eb518a760a17f3e9a33b4f79bbd9bb8f7b2acb"
+                  },
+                  {
+                      "path":  "skills/vivado-hardware-fastflow/schemas/board_profile.schema.json",
+                      "size":  1213,
+                      "sha256":  "17600c10a887718efb40eaf40f717c1641e8f52e4a597301586b8ca1989012d2"
+                  },
+                  {
+                      "path":  "skills/vivado-hardware-fastflow/schemas/ip_recipe.schema.json",
+                      "size":  1313,
+                      "sha256":  "ea5845b11be1e078b4ff921274e73d21fe62673f4e65302722d92145c9c62a1f"
+                  },
+                  {
+                      "path":  "skills/vivado-hardware-fastflow/scripts/probe_ip_catalog.py",
+                      "size":  1829,
+                      "sha256":  "7eb4d772c5d22e2383e51af99fabc2d517c673e9dc134b7ea30944a3e6ad1feb"
+                  },
+                  {
+                      "path":  "skills/vivado-hardware-fastflow/scripts/render_ip_tcl.py",
+                      "size":  1878,
+                      "sha256":  "ad8a45d5b548c6bdac19e99bd503380e58354741abeae41d657c13b0697d9462"
+                  },
+                  {
+                      "path":  "skills/vivado-hardware-fastflow/scripts/render_templates.py",
+                      "size":  3280,
+                      "sha256":  "0d910474748e508b7204e68b58cbe05c5e3832c829e5c01523417bfeb2f791f6"
+                  },
+                  {
+                      "path":  "skills/vivado-hardware-fastflow/scripts/summarize_reports.py",
+                      "size":  1479,
+                      "sha256":  "d9b860c22f8bac8636c439e76bdbff1bc395fa65c64a29d9d1931156e03eae63"
+                  },
+                  {
+                      "path":  "skills/vivado-hardware-fastflow/SKILL.md",
+                      "size":  5972,
+                      "sha256":  "e220752ca77cc37d88d111c744d5ddce3624e9bd7fd7af27ceabee2c34c2dcaf"
+                  },
+                  {
+                      "path":  "skills/vivado-hardware-fastflow/templates/00_env_check.tcl",
+                      "size":  505,
+                      "sha256":  "0681fdee8eb6a3a7857265331b9b3afe08261adbcf92d1a5ce555de4418c876e"
+                  },
+                  {
+                      "path":  "skills/vivado-hardware-fastflow/templates/10_simulate.tcl",
+                      "size":  250,
+                      "sha256":  "ac3fc1269a2b224425de7fd07cb9d0f75c98c8ccb35817cf73992938ef1c0c7e"
+                  },
+                  {
+                      "path":  "skills/vivado-hardware-fastflow/templates/20_synth.tcl",
+                      "size":  447,
+                      "sha256":  "0e5bb8f69ae45ae7b0bbc285a6ff68e450aa629a93ce25c1a2337553f5da0a9a"
+                  },
+                  {
+                      "path":  "skills/vivado-hardware-fastflow/templates/30_impl.tcl",
+                      "size":  437,
+                      "sha256":  "d9e8c0487c6c06208d38c70d31bcd5947f60afe5fcdc222d799266f333ac5d30"
+                  },
+                  {
+                      "path":  "skills/vivado-hardware-fastflow/templates/40_bitstream.tcl",
+                      "size":  431,
+                      "sha256":  "61e64f0f329e9b39e269b3a3208884e078680bef73bcb58277fae84753bd7ecb"
+                  },
+                  {
+                      "path":  "skills/vivado-hardware-fastflow/templates/50_program.tcl",
+                      "size":  561,
+                      "sha256":  "fd1589c0065d155bfbd1f40bde6afb4d7c25ed33e412de0a425f5eb35bdf1421"
+                  },
+                  {
+                      "path":  "skills/vivado-hardware-fastflow/templates/60_capture_ila.tcl",
+                      "size":  925,
+                      "sha256":  "e4ac65d8089b9619c539285c013ca85a32171acae6621d2cf8446305b1b19563"
+                  }
+              ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "selectio_wiz.dac5662_ddr_clock_forward",
+  "description": "SelectIO Interface Wizard recipe for DAC5662 style 12-bit DDR output with single-ended clock forwarding.",
+  "vlnv": "xilinx.com:ip:selectio_wiz:5.1",
+  "tested": {
+    "vivado": ["2023.2"],
+    "parts": ["xc7a100tfgg484-2"]
+  },
+  "intent_schema": {
+    "system_data_width": "integer",
+    "clock_forward_iostandard": "string"
+  },
+  "defaults": {
+    "system_data_width": 12,
+    "clock_forward_iostandard": "LVCMOS33"
+  },
+  "config_map": {
+    "system_data_width": "CONFIG.SYSTEM_DATA_WIDTH",
+    "clock_forward_iostandard": "CONFIG.CLK_FWD_IO_STD"
+  },
+  "fixed_config": {
+    "CONFIG.BUS_DIR": "OUTPUTS",
+    "CONFIG.SELIO_ACTIVE_EDGE": "DDR",
+    "CONFIG.SELIO_INTERFACE_TYPE": "NETWORKING",
+    "CONFIG.SELIO_CLK_SIG_TYPE": "SINGLE",
+    "CONFIG.SELIO_CLK_BUF": "MMCM",
+    "CONFIG.SELIO_DDR_ALIGNMENT": "SAME_EDGE_PIPELINED",
+    "CONFIG.SELIO_ODDR_ALIGNMENT": "SAME_EDGE",
+    "CONFIG.CLK_FWD": "true",
+    "CONFIG.CLK_FWD_SIG_TYPE": "SINGLE",
+    "CONFIG.CONFIG_CLK_FWD": "true"
+  },
+  "validation": {
+    "commands": ["create_ip", "set_property", "generate_target all", "check generated stub ports"],
+    "expected_files": ["<module>.xci", "<module>_stub.v"]
+  },
+  "pitfalls": [
+    "Setting CONFIG.CONFIG_CLK_FWD alone is not enough; set CONFIG.CLK_FWD true first or Vivado ignores clock forwarding.",
+    "CONFIG.SELIO_CLK_IO_STD can be disabled for this mode and may remain LVCMOS18; the forwarded output clock standard is CONFIG.CLK_FWD_IO_STD.",
+    "Validate that the generated ports include data_out_from_device[23:0], data_out_to_pins[11:0], clk_in, clk_reset, io_reset, and clk_to_pins."
+  ]
+}

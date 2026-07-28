@@ -1,0 +1,33 @@
+{
+  "schema": "vivado-ip-recipe/v1",
+  "created_at": "2026-07-22T23:55:00",
+  "ip_name": "vio",
+  "recipe_name": "hx7a75a-kimi-test-2in-4out",
+  "module_name": "vio_kimi",
+  "version": "3.0",
+  "status": "validated",
+  "config": {
+    "CONFIG.C_NUM_PROBE_IN": "2",
+    "CONFIG.C_PROBE_IN0_WIDTH": "32",
+    "CONFIG.C_PROBE_IN1_WIDTH": "1",
+    "CONFIG.C_NUM_PROBE_OUT": "4",
+    "CONFIG.C_PROBE_OUT0_WIDTH": "16",
+    "CONFIG.C_PROBE_OUT0_INIT_VAL": "0x1234",
+    "CONFIG.C_PROBE_OUT1_WIDTH": "16",
+    "CONFIG.C_PROBE_OUT1_INIT_VAL": "0x0025",
+    "CONFIG.C_PROBE_OUT2_WIDTH": "3",
+    "CONFIG.C_PROBE_OUT2_INIT_VAL": "0x3",
+    "CONFIG.C_PROBE_OUT3_WIDTH": "1",
+    "CONFIG.C_PROBE_OUT3_INIT_VAL": "0x0",
+    "CONFIG.C_EN_SYNCHRONIZATION": "1",
+    "CONFIG.C_EN_PROBE_IN_ACTIVITY": "1"
+  },
+  "ports": ["clk", "probe_in0", "probe_in1", "probe_out0", "probe_out1", "probe_out2", "probe_out3"],
+  "notes": [
+    "Kimi_test operand/control VIO: probe_in0=mult product(32b), probe_in1=heartbeat, out0/out1=16b operands, out2=3b mode, out3=1b trigger.",
+    "Hardware probe objects appear as net names (vio_a/vio_b/mult_p), NOT probe_outN names; requires refresh_hw_device -update_hw_probes true after programming."
+  ],
+  "evidence": [
+    "E:/CODE_storage/FPGA/Kimi/Kimi_test reports/hw_verification.txt: 4/4 VIO write-readback PASS on xc7a75t_0, Vivado 2023.2, 2026-07-23 (100x7, -5x9, 0x1234x0x0025, 0x7FFFx0x7FFF)."
+  ]
+}

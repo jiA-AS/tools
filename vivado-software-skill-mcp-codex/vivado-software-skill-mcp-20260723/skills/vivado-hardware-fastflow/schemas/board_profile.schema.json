@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Vivado Board Profile",
+  "type": "object",
+  "required": ["schema", "board_id", "vendor", "part", "default_programming"],
+  "properties": {
+    "schema": {"const": "vivado-board-profile/v1"},
+    "board_id": {"type": "string"},
+    "display_name": {"type": "string"},
+    "vendor": {"type": "string"},
+    "part": {"type": "string"},
+    "default_programming": {"type": "string", "enum": ["sram", "manual", "flash"]},
+    "clocks": {"type": "array", "items": {"type": "object"}},
+    "resets": {"type": "array", "items": {"type": "object"}},
+    "buttons": {"type": "array", "items": {"type": "object"}},
+    "switches": {"type": "array", "items": {"type": "object"}},
+    "leds": {"type": "array", "items": {"type": "object"}},
+    "seven_segment": {"type": "object"},
+    "connectors": {"type": "object"},
+    "debug": {"type": "object"},
+    "forbidden_io": {"type": "array", "items": {"type": "object"}},
+    "xdc_sources": {"type": "array", "items": {"type": "string"}},
+    "notes": {"type": "array", "items": {"type": "string"}},
+    "evidence": {"type": "array", "items": {"type": "string"}}
+  },
+  "additionalProperties": true
+}

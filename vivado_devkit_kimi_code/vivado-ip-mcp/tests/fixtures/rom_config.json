@@ -1,0 +1,5 @@
+{
+  "Memory_Type": "Single_Port_ROM",
+  "Write_Width_A": 12,
+  "Write_Depth_A": 256
+}

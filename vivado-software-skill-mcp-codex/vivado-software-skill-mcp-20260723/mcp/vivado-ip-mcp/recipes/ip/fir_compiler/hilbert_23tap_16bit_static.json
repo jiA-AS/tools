@@ -1,0 +1,159 @@
+{
+  "schema": "vivado-ip-recipe/v1",
+  "created_at": "2026-05-22T20:03:17",
+  "ip_name": "fir_compiler",
+  "recipe_name": "hilbert_23tap_16bit_static",
+  "module_name": "fir_hilbert_16s",
+  "version": "7.2",
+  "config": {
+    "Filter_Type": "Hilbert",
+    "CoefficientSource": "Vector",
+    "CoefficientVector": "-3,0,-5,0,-9,0,-17,0,-36,0,-111,0,111,0,36,0,17,0,9,0,5,0,3",
+    "Coefficient_Width": 16,
+    "Coefficient_Sign": "Signed",
+    "Coefficient_Fractional_Bits": 0,
+    "Data_Width": 16,
+    "Data_Sign": "Signed",
+    "Data_Fractional_Bits": 0,
+    "Output_Rounding_Mode": "Full_Precision",
+    "RateSpecification": "Frequency_Specification",
+    "Sample_Frequency": 50.0,
+    "Clock_Frequency": 100.0,
+    "Coefficient_Reload": false,
+    "Has_ACLKEN": false,
+    "Has_ARESETn": true,
+    "M_DATA_Has_TREADY": false,
+    "DATA_Has_TLAST": "Not_Required"
+  },
+  "defaults": {},
+  "final": {
+    "CONFIG.Filter_Type": "Hilbert",
+    "CONFIG.CoefficientSource": "Vector",
+    "CONFIG.CoefficientVector": "-3,0,-5,0,-9,0,-17,0,-36,0,-111,0,111,0,36,0,17,0,9,0,5,0,3",
+    "CONFIG.Coefficient_Structure": "Hilbert",
+    "CONFIG.Coefficient_Width": "16",
+    "CONFIG.Coefficient_Sign": "Signed",
+    "CONFIG.Coefficient_Fractional_Bits": "0",
+    "CONFIG.Data_Width": "16",
+    "CONFIG.Data_Sign": "Signed",
+    "CONFIG.Data_Fractional_Bits": "0",
+    "CONFIG.Output_Rounding_Mode": "Full_Precision",
+    "CONFIG.Output_Width": "25",
+    "CONFIG.RateSpecification": "Frequency_Specification",
+    "CONFIG.Sample_Frequency": "50.0",
+    "CONFIG.Clock_Frequency": "100.0",
+    "CONFIG.Coefficient_Reload": "false",
+    "CONFIG.Has_ACLKEN": "false",
+    "CONFIG.Has_ARESETn": "true",
+    "CONFIG.M_DATA_Has_TREADY": "false",
+    "CONFIG.DATA_Has_TLAST": "Not_Required",
+    "CONFIG.ColumnConfig": "3"
+  },
+  "ports": [
+    "aclk",
+    "aresetn",
+    "m_axis_data_tdata",
+    "m_axis_data_tvalid",
+    "s_axis_data_tdata",
+    "s_axis_data_tready",
+    "s_axis_data_tvalid"
+  ],
+  "generated_files": [
+    "synth/fir_hilbert_16s.vhd",
+    "sim/fir_hilbert_16s.vhd",
+    "fir_hilbert_16s.veo",
+    "fir_hilbert_16s.mif",
+    "fir_hilbert_16s_ooc.xdc"
+  ],
+  "audit": {
+    "status": "ok",
+    "changes": {
+      "CONFIG.Clock_Frequency": {
+        "default": null,
+        "final": "100.0"
+      },
+      "CONFIG.CoefficientSource": {
+        "default": null,
+        "final": "Vector"
+      },
+      "CONFIG.CoefficientVector": {
+        "default": null,
+        "final": "-3,0,-5,0,-9,0,-17,0,-36,0,-111,0,111,0,36,0,17,0,9,0,5,0,3"
+      },
+      "CONFIG.Coefficient_Fractional_Bits": {
+        "default": null,
+        "final": "0"
+      },
+      "CONFIG.Coefficient_Reload": {
+        "default": null,
+        "final": "false"
+      },
+      "CONFIG.Coefficient_Sign": {
+        "default": null,
+        "final": "Signed"
+      },
+      "CONFIG.Coefficient_Structure": {
+        "default": null,
+        "final": "Hilbert"
+      },
+      "CONFIG.Coefficient_Width": {
+        "default": null,
+        "final": "16"
+      },
+      "CONFIG.ColumnConfig": {
+        "default": null,
+        "final": "3"
+      },
+      "CONFIG.DATA_Has_TLAST": {
+        "default": null,
+        "final": "Not_Required"
+      },
+      "CONFIG.Data_Fractional_Bits": {
+        "default": null,
+        "final": "0"
+      },
+      "CONFIG.Data_Sign": {
+        "default": null,
+        "final": "Signed"
+      },
+      "CONFIG.Data_Width": {
+        "default": null,
+        "final": "16"
+      },
+      "CONFIG.Filter_Type": {
+        "default": null,
+        "final": "Hilbert"
+      },
+      "CONFIG.Has_ACLKEN": {
+        "default": null,
+        "final": "false"
+      },
+      "CONFIG.Has_ARESETn": {
+        "default": null,
+        "final": "true"
+      },
+      "CONFIG.M_DATA_Has_TREADY": {
+        "default": null,
+        "final": "false"
+      },
+      "CONFIG.Output_Rounding_Mode": {
+        "default": null,
+        "final": "Full_Precision"
+      },
+      "CONFIG.Output_Width": {
+        "default": null,
+        "final": "25"
+      },
+      "CONFIG.RateSpecification": {
+        "default": null,
+        "final": "Frequency_Specification"
+      },
+      "CONFIG.Sample_Frequency": {
+        "default": null,
+        "final": "50.0"
+      }
+    },
+    "resolved_hazards": [],
+    "unexpected_ports": []
+  }
+}

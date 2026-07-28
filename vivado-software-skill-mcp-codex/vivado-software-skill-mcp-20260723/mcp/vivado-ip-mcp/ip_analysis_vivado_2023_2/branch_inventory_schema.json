@@ -1,0 +1,272 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Vivado IP branch inventory",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "vivado_version",
+    "ip",
+    "opened_branch",
+    "opened_paths",
+    "unopened_paths",
+    "parameters",
+    "declaration",
+    "unknowns"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "integer",
+      "const": 1
+    },
+    "vivado_version": {
+      "type": "string"
+    },
+    "ip": {
+      "type": "object",
+      "required": ["name", "version"],
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string"
+        },
+        "vlnv": {
+          "type": ["string", "null"]
+        },
+        "catalog_dir": {
+          "type": ["string", "null"]
+        }
+      }
+    },
+    "opened_branch": {
+      "type": "object",
+      "required": ["path", "intent", "status"],
+      "properties": {
+        "path": {
+          "type": "string"
+        },
+        "intent": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string",
+          "enum": ["opened", "partially_opened"]
+        }
+      }
+    },
+    "opened_paths": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/path_item"
+      }
+    },
+    "unopened_paths": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/path_item"
+      }
+    },
+    "parameters": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/parameter_item"
+      }
+    },
+    "port_impact": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/port_item"
+      }
+    },
+    "declaration": {
+      "type": "object",
+      "required": ["create_ip", "set_property_template"],
+      "properties": {
+        "create_ip": {
+          "type": "string"
+        },
+        "set_property_template": {
+          "type": "string"
+        },
+        "minimal_config_keys": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "branch_config_keys": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "forbidden_guess_keys": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "unknowns": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/unknown_item"
+      }
+    }
+  },
+  "$defs": {
+    "path_item": {
+      "type": "object",
+      "required": ["path", "state"],
+      "properties": {
+        "path": {
+          "type": "string"
+        },
+        "state": {
+          "type": "string",
+          "enum": ["opened", "partially_opened", "adjacent_unopened"]
+        },
+        "reason": {
+          "type": ["string", "null"]
+        },
+        "discovered_from": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": ["docs", "component.xml", "xgui", "probe", "inference"]
+          }
+        }
+      }
+    },
+    "parameter_item": {
+      "type": "object",
+      "required": ["config_key", "name", "role", "source", "needs_probe", "needs_validate"],
+      "properties": {
+        "config_key": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "display_name": {
+          "type": ["string", "null"]
+        },
+        "default": {
+          "type": ["string", "number", "boolean", "null"]
+        },
+        "value_type": {
+          "type": ["string", "null"]
+        },
+        "legal_values": {
+          "type": ["array", "null"],
+          "items": {
+            "type": ["string", "number", "boolean"]
+          }
+        },
+        "range": {
+          "type": ["object", "null"],
+          "properties": {
+            "min": {
+              "type": ["number", "null"]
+            },
+            "max": {
+              "type": ["number", "null"]
+            },
+            "unit": {
+              "type": ["string", "null"]
+            }
+          }
+        },
+        "gui_group": {
+          "type": ["string", "null"]
+        },
+        "role": {
+          "type": "string",
+          "enum": [
+            "selector",
+            "branch_parameter",
+            "derived",
+            "hidden",
+            "port_enabler",
+            "validation_only",
+            "cosmetic"
+          ]
+        },
+        "source": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": ["docs", "component.xml", "xgui", "probe", "inference"]
+          }
+        },
+        "dependency": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "on": {
+                "type": "string"
+              },
+              "condition": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "needs_probe": {
+          "type": "boolean"
+        },
+        "needs_validate": {
+          "type": "boolean"
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "port_item": {
+      "type": "object",
+      "properties": {
+        "condition": {
+          "type": "string"
+        },
+        "expected_ports": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "optional_ports": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "needs_validate": {
+          "type": "boolean"
+        }
+      }
+    },
+    "unknown_item": {
+      "type": "object",
+      "required": ["item", "reason", "resolve_by"],
+      "properties": {
+        "item": {
+          "type": "string"
+        },
+        "reason": {
+          "type": "string"
+        },
+        "resolve_by": {
+          "type": "string",
+          "enum": ["probe_defaults", "validate_config", "manual_doc_read"]
+        }
+      }
+    }
+  }
+}

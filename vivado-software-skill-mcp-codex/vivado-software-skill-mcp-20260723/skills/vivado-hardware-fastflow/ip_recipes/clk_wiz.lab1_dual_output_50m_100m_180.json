@@ -1,0 +1,55 @@
+{
+  "name": "clk_wiz.lab1_dual_output_50m_100m_180",
+  "description": "Clocking Wizard for Lab1/DSP100T style designs: 50 MHz single-ended input, 50 MHz logic clock, 100 MHz DAC clock shifted by 180 degrees, locked output, no reset input.",
+  "vlnv": "xilinx.com:ip:clk_wiz:6.0",
+  "tested": {
+    "vivado": ["2023.2"],
+    "parts": ["xc7a100tfgg484-2"]
+  },
+  "intent_schema": {
+    "input_freq_mhz": "number",
+    "clkout1_port": "string",
+    "clkout1_freq_mhz": "number",
+    "clkout1_phase_deg": "number",
+    "clkout2_port": "string",
+    "clkout2_freq_mhz": "number",
+    "clkout2_phase_deg": "number"
+  },
+  "defaults": {
+    "input_freq_mhz": 50,
+    "clkout1_port": "clk_out_50m",
+    "clkout1_freq_mhz": 50,
+    "clkout1_phase_deg": 0.0,
+    "clkout2_port": "clk_out_100m",
+    "clkout2_freq_mhz": 100.0,
+    "clkout2_phase_deg": 180
+  },
+  "config_map": {
+    "input_freq_mhz": "CONFIG.PRIM_IN_FREQ",
+    "clkout1_port": "CONFIG.CLK_OUT1_PORT",
+    "clkout1_freq_mhz": "CONFIG.CLKOUT1_REQUESTED_OUT_FREQ",
+    "clkout1_phase_deg": "CONFIG.CLKOUT1_REQUESTED_PHASE",
+    "clkout2_port": "CONFIG.CLK_OUT2_PORT",
+    "clkout2_freq_mhz": "CONFIG.CLKOUT2_REQUESTED_OUT_FREQ",
+    "clkout2_phase_deg": "CONFIG.CLKOUT2_REQUESTED_PHASE"
+  },
+  "fixed_config": {
+    "CONFIG.PRIM_SOURCE": "Single_ended_clock_capable_pin",
+    "CONFIG.CLKIN1_JITTER_PS": "200.0",
+    "CONFIG.PRIMARY_PORT": "clk_in1",
+    "CONFIG.CLKOUT1_USED": "true",
+    "CONFIG.CLKOUT2_USED": "true",
+    "CONFIG.USE_LOCKED": "true",
+    "CONFIG.LOCKED_PORT": "locked",
+    "CONFIG.USE_RESET": "false"
+  },
+  "validation": {
+    "commands": ["create_ip", "set_property", "generate_target all", "check generated stub ports"],
+    "expected_files": ["<module>.xci", "<module>_stub.v"]
+  },
+  "pitfalls": [
+    "Vivado 2023.2 uses CONFIG.CLK_OUT1_PORT and CONFIG.CLK_OUT2_PORT; CONFIG.CLKOUT1_PORT and CONFIG.CLKOUT2_PORT are invalid.",
+    "Do not add an RTL reset port unless CONFIG.USE_RESET is true.",
+    "The generated clock names are driven by CLK_OUTx_PORT, not by the GUI label text."
+  ]
+}

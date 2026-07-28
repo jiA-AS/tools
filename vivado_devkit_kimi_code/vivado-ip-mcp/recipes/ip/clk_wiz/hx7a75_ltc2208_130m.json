@@ -1,0 +1,49 @@
+{
+  "schema": "vivado-ip-recipe/v1",
+  "created_at": "2026-07-15T23:05:42",
+  "ip_name": "clk_wiz",
+  "recipe_name": "hx7a75_ltc2208_130m",
+  "module_name": "clk_wiz_ltc2208_130m",
+  "version": "6.0",
+  "status": "validated",
+  "config": {
+    "CONFIG.PRIM_IN_FREQ": "50.000",
+    "CONFIG.CLKOUT1_REQUESTED_OUT_FREQ": "130.000"
+  },
+  "defaults": {},
+  "final": {},
+  "ports": [
+    "clk_in1",
+    "clk_out1",
+    "locked",
+    "reset"
+  ],
+  "generated_files": [
+    "clk_wiz_ltc2208_130m.xci"
+  ],
+  "audit": {
+    "status": "ok",
+    "changes": {
+      "CONFIG.CLKOUT1_REQUESTED_OUT_FREQ": {
+        "default": null,
+        "final": "130.000"
+      },
+      "CONFIG.PRIM_IN_FREQ": {
+        "default": null,
+        "final": "50.000"
+      }
+    },
+    "resolved_hazards": [],
+    "unexpected_ports": []
+  },
+  "notes": [
+    "HX7A75A 50 MHz Y18 oscillator to 130 MHz LTC2208 encode clock.",
+    "Forward clk_out1 through an ODDR to the GPIO pin; do not drive the ADC clock from fabric combinational logic.",
+    "Functional ADC test clock; precision SNR/SFDR testing should use a lower-jitter external encode source."
+  ],
+  "evidence": [
+    "Vivado 2023.2 IP Catalog xilinx.com:ip:clk_wiz:6.0",
+    "vivado-ip MCP validate_config succeeded on xc7a75tfgg484-2",
+    "Generated ports: clk_in1, clk_out1, locked, reset"
+  ]
+}

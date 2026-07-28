@@ -1,0 +1,101 @@
+{
+  "schema": "vivado-ip-recipe/v1",
+  "created_at": "2026-07-15T23:27:43",
+  "ip_name": "fifo_generator",
+  "recipe_name": "hx7a75_ltc2208_cdc_17x1024_fwft",
+  "module_name": "fifo_ltc2208_cdc",
+  "version": "13.2",
+  "status": "validated",
+  "config": {
+    "CONFIG.Fifo_Implementation": "Independent_Clocks_Block_RAM",
+    "CONFIG.Input_Data_Width": "17",
+    "CONFIG.Output_Data_Width": "17",
+    "CONFIG.Input_Depth": "1024",
+    "CONFIG.Performance_Options": "First_Word_Fall_Through",
+    "CONFIG.Reset_Type": "Asynchronous_Reset",
+    "CONFIG.Enable_Reset_Synchronization": "true",
+    "CONFIG.synchronization_stages": "2",
+    "CONFIG.Valid_Flag": "true",
+    "CONFIG.Overflow_Flag": "true",
+    "CONFIG.Underflow_Flag": "true"
+  },
+  "defaults": {},
+  "final": {},
+  "ports": [
+    "din",
+    "dout",
+    "empty",
+    "full",
+    "overflow",
+    "rd_clk",
+    "rd_en",
+    "rd_rst_busy",
+    "rst",
+    "underflow",
+    "valid",
+    "wr_clk",
+    "wr_en",
+    "wr_rst_busy"
+  ],
+  "generated_files": [],
+  "audit": {
+    "status": "ok",
+    "changes": {
+      "CONFIG.Enable_Reset_Synchronization": {
+        "default": null,
+        "final": "true"
+      },
+      "CONFIG.Fifo_Implementation": {
+        "default": null,
+        "final": "Independent_Clocks_Block_RAM"
+      },
+      "CONFIG.Input_Data_Width": {
+        "default": null,
+        "final": "17"
+      },
+      "CONFIG.Input_Depth": {
+        "default": null,
+        "final": "1024"
+      },
+      "CONFIG.Output_Data_Width": {
+        "default": null,
+        "final": "17"
+      },
+      "CONFIG.Overflow_Flag": {
+        "default": null,
+        "final": "true"
+      },
+      "CONFIG.Performance_Options": {
+        "default": null,
+        "final": "First_Word_Fall_Through"
+      },
+      "CONFIG.Reset_Type": {
+        "default": null,
+        "final": "Asynchronous_Reset"
+      },
+      "CONFIG.Underflow_Flag": {
+        "default": null,
+        "final": "true"
+      },
+      "CONFIG.Valid_Flag": {
+        "default": null,
+        "final": "true"
+      },
+      "CONFIG.synchronization_stages": {
+        "default": null,
+        "final": "2"
+      }
+    },
+    "resolved_hazards": [],
+    "unexpected_ports": []
+  },
+  "notes": [
+    "ADC cannot be backpressured; overflow means a sample was dropped and must be counted.",
+    "1024 samples provide 7.877 us of elasticity at 130 MSPS; this is CDC elasticity, not long-term storage.",
+    "FWFT presents a stable valid word until rd_en consumes it."
+  ],
+  "evidence": [
+    "Vivado 2023.2 generate_target all on xc7a75tfgg484-2 completed successfully",
+    "17-bit payload packs LTC2208 OFA with signed DA[15:0]"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "name": "blk_mem_gen.single_port_rom",
+  "description": "Block Memory Generator native single-port ROM with configurable width and depth.",
+  "vlnv": "xilinx.com:ip:blk_mem_gen:*",
+  "tested": {
+    "vivado": ["2023.2"],
+    "parts": ["xc7a100tcsg324-1"]
+  },
+  "intent_schema": {
+    "read_width": "integer",
+    "depth": "integer",
+    "enable_pin": "string",
+    "load_init_file": "boolean",
+    "coe_file": "string"
+  },
+  "defaults": {
+    "read_width": 16,
+    "depth": 256,
+    "enable_pin": "Use_ENA_Pin",
+    "load_init_file": false,
+    "coe_file": "no_coe_file_loaded"
+  },
+  "config_map": {
+    "read_width": "CONFIG.Read_Width_A",
+    "depth": "CONFIG.Write_Depth_A",
+    "enable_pin": "CONFIG.Enable_A",
+    "load_init_file": "CONFIG.Load_Init_File",
+    "coe_file": "CONFIG.Coe_File"
+  },
+  "fixed_config": {
+    "CONFIG.Memory_Type": "Single_Port_ROM",
+    "CONFIG.Interface_Type": "Native",
+    "CONFIG.use_bram_block": "Stand_Alone"
+  },
+  "validation": {
+    "commands": ["create_ip", "set_property", "generate_target all"],
+    "expected_files": ["<module>.xci"]
+  },
+  "pitfalls": [
+    "For ROM, Vivado still uses Write_Depth_A as the depth CONFIG key.",
+    "COE initialization is optional; do not set a real COE file unless it exists.",
+    "The IP declaration does not connect the ROM into surrounding RTL."
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "schema": "vivado-ip-recipe/v1",
+  "created_at": "2026-05-22T20:03:17",
+  "ip_name": "xfft",
+  "recipe_name": "fixed_1024_stream_16bit_natural_order",
+  "module_name": "xfft_1024_stream_fixed16",
+  "version": "9.1",
+  "config": {
+    "channels": 1,
+    "transform_length": 1024,
+    "implementation_options": "pipelined_streaming_io",
+    "run_time_configurable_transform_length": false,
+    "data_format": "fixed_point",
+    "input_width": 16,
+    "phase_factor_width": 16,
+    "scaling_options": "scaled",
+    "rounding_modes": "truncation",
+    "throttle_scheme": "nonrealtime",
+    "output_ordering": "natural_order",
+    "aclken": false,
+    "aresetn": true
+  },
+  "defaults": {},
+  "final": {
+    "CONFIG.channels": "1",
+    "CONFIG.transform_length": "1024",
+    "CONFIG.implementation_options": "pipelined_streaming_io",
+    "CONFIG.run_time_configurable_transform_length": "false",
+    "CONFIG.data_format": "fixed_point",
+    "CONFIG.input_width": "16",
+    "CONFIG.phase_factor_width": "16",
+    "CONFIG.scaling_options": "scaled",
+    "CONFIG.rounding_modes": "truncation",
+    "CONFIG.throttle_scheme": "nonrealtime",
+    "CONFIG.output_ordering": "natural_order",
+    "CONFIG.aclken": "false",
+    "CONFIG.aresetn": "true",
+    "CONFIG.number_of_stages_using_block_ram_for_data_and_phase_factors": "3"
+  },
+  "ports": [
+    "aclk",
+    "aresetn",
+    "event_data_in_channel_halt",
+    "event_data_out_channel_halt",
+    "event_frame_started",
+    "event_status_channel_halt",
+    "event_tlast_missing",
+    "event_tlast_unexpected",
+    "m_axis_data_tdata",
+    "m_axis_data_tlast",
+    "m_axis_data_tready",
+    "m_axis_data_tvalid",
+    "s_axis_config_tdata",
+    "s_axis_config_tready",
+    "s_axis_config_tvalid",
+    "s_axis_data_tdata",
+    "s_axis_data_tlast",
+    "s_axis_data_tready",
+    "s_axis_data_tvalid"
+  ],
+  "generated_files": [
+    "synth/xfft_1024_stream_fixed16.vhd",
+    "sim/xfft_1024_stream_fixed16.vhd",
+    "xfft_1024_stream_fixed16.veo",
+    "xfft_1024_stream_fixed16_ooc.xdc"
+  ],
+  "audit": {
+    "status": "ok",
+    "changes": {
+      "CONFIG.aclken": {
+        "default": null,
+        "final": "false"
+      },
+      "CONFIG.aresetn": {
+        "default": null,
+        "final": "true"
+      },
+      "CONFIG.channels": {
+        "default": null,
+        "final": "1"
+      },
+      "CONFIG.data_format": {
+        "default": null,
+        "final": "fixed_point"
+      },
+      "CONFIG.implementation_options": {
+        "default": null,
+        "final": "pipelined_streaming_io"
+      },
+      "CONFIG.input_width": {
+        "default": null,
+        "final": "16"
+      },
+      "CONFIG.number_of_stages_using_block_ram_for_data_and_phase_factors": {
+        "default": null,
+        "final": "3"
+      },
+      "CONFIG.output_ordering": {
+        "default": null,
+        "final": "natural_order"
+      },
+      "CONFIG.phase_factor_width": {
+        "default": null,
+        "final": "16"
+      },
+      "CONFIG.rounding_modes": {
+        "default": null,
+        "final": "truncation"
+      },
+      "CONFIG.run_time_configurable_transform_length": {
+        "default": null,
+        "final": "false"
+      },
+      "CONFIG.scaling_options": {
+        "default": null,
+        "final": "scaled"
+      },
+      "CONFIG.throttle_scheme": {
+        "default": null,
+        "final": "nonrealtime"
+      },
+      "CONFIG.transform_length": {
+        "default": null,
+        "final": "1024"
+      }
+    },
+    "resolved_hazards": [],
+    "unexpected_ports": []
+  }
+}

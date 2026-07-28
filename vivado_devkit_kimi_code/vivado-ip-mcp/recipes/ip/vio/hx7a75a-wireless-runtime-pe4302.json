@@ -1,0 +1,82 @@
+{
+  "schema": "vivado-ip-recipe/v1",
+  "created_at": "2026-07-11T10:58:29",
+  "ip_name": "vio",
+  "recipe_name": "hx7a75a-wireless-runtime-pe4302",
+  "module_name": "vio_runtime_control",
+  "version": "3.0",
+  "status": "validated",
+  "config": {
+    "CONFIG.C_NUM_PROBE_IN": "1",
+    "CONFIG.C_NUM_PROBE_OUT": "2",
+    "CONFIG.C_PROBE_IN0_WIDTH": "96",
+    "CONFIG.C_PROBE_OUT0_WIDTH": "62",
+    "CONFIG.C_PROBE_OUT0_INIT_VAL": "0x3F400040000010D1",
+    "CONFIG.C_PROBE_OUT1_WIDTH": "3",
+    "CONFIG.C_PROBE_OUT1_INIT_VAL": "0x0",
+    "CONFIG.C_EN_SYNCHRONIZATION": "1"
+  },
+  "defaults": {},
+  "final": {
+    "CONFIG.C_NUM_PROBE_IN": "1",
+    "CONFIG.C_NUM_PROBE_OUT": "2",
+    "CONFIG.C_PROBE_IN0_WIDTH": "96",
+    "CONFIG.C_PROBE_OUT0_WIDTH": "62",
+    "CONFIG.C_PROBE_OUT0_INIT_VAL": "0x3F400040000010D1",
+    "CONFIG.C_PROBE_OUT1_WIDTH": "3",
+    "CONFIG.C_PROBE_OUT1_INIT_VAL": "0x0",
+    "CONFIG.C_EN_SYNCHRONIZATION": "1"
+  },
+  "ports": [
+    "clk",
+    "probe_in0",
+    "probe_out0",
+    "probe_out1"
+  ],
+  "generated_files": [],
+  "audit": {
+    "status": "ok",
+    "changes": {
+      "CONFIG.C_EN_SYNCHRONIZATION": {
+        "default": null,
+        "final": "1"
+      },
+      "CONFIG.C_NUM_PROBE_IN": {
+        "default": null,
+        "final": "1"
+      },
+      "CONFIG.C_NUM_PROBE_OUT": {
+        "default": null,
+        "final": "2"
+      },
+      "CONFIG.C_PROBE_IN0_WIDTH": {
+        "default": null,
+        "final": "96"
+      },
+      "CONFIG.C_PROBE_OUT0_INIT_VAL": {
+        "default": null,
+        "final": "0x3F400040000010D1"
+      },
+      "CONFIG.C_PROBE_OUT0_WIDTH": {
+        "default": null,
+        "final": "62"
+      },
+      "CONFIG.C_PROBE_OUT1_INIT_VAL": {
+        "default": null,
+        "final": "0x0"
+      },
+      "CONFIG.C_PROBE_OUT1_WIDTH": {
+        "default": null,
+        "final": "3"
+      }
+    },
+    "resolved_hazards": [],
+    "unexpected_ports": []
+  },
+  "notes": [
+    "Bits 61:56 carry PE4302 attenuation code; bits 55:0 retain the existing waveform runtime contract."
+  ],
+  "evidence": [
+    "Validated with Vivado 2023.2 and xc7a75tfgg484-2 on 2026-07-11."
+  ]
+}

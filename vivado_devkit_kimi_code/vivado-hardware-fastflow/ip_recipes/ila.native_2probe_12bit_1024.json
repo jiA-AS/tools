@@ -1,0 +1,44 @@
+{
+  "name": "ila.native_2probe_12bit_1024",
+  "description": "ILA native-mode debug core with two 12-bit probes and 1024-sample depth.",
+  "vlnv": "xilinx.com:ip:ila:6.2",
+  "tested": {
+    "vivado": ["2023.2"],
+    "parts": ["xc7a100tfgg484-2"]
+  },
+  "intent_schema": {
+    "probe0_width": "integer",
+    "probe1_width": "integer",
+    "data_depth": "integer"
+  },
+  "defaults": {
+    "probe0_width": 12,
+    "probe1_width": 12,
+    "data_depth": 1024
+  },
+  "config_map": {
+    "probe0_width": "CONFIG.C_PROBE0_WIDTH",
+    "probe1_width": "CONFIG.C_PROBE1_WIDTH",
+    "data_depth": "CONFIG.C_DATA_DEPTH"
+  },
+  "fixed_config": {
+    "CONFIG.C_MONITOR_TYPE": "Native",
+    "CONFIG.C_NUM_OF_PROBES": "2",
+    "CONFIG.C_INPUT_PIPE_STAGES": "0",
+    "CONFIG.C_EN_STRG_QUAL": "0",
+    "CONFIG.C_ADV_TRIGGER": "false",
+    "CONFIG.C_TRIGIN_EN": "false",
+    "CONFIG.C_TRIGOUT_EN": "false",
+    "CONFIG.ALL_PROBE_SAME_MU": "true",
+    "CONFIG.ALL_PROBE_SAME_MU_CNT": "1"
+  },
+  "validation": {
+    "commands": ["create_ip", "set_property", "generate_target all", "check generated stub ports", "check .ltx after implementation"],
+    "expected_files": ["<module>.xci", "<top>.ltx"]
+  },
+  "pitfalls": [
+    "ILA validates at implementation/debug-probe generation time as well as at create_ip time.",
+    "Probe widths must match RTL exactly or synthesis fails or silently truncates depending on connection style.",
+    "This recipe does not define trigger conditions; Hardware Manager capture scripts must configure triggers separately."
+  ]
+}

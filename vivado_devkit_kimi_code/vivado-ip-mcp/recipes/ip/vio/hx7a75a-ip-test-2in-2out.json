@@ -1,0 +1,91 @@
+{
+  "schema": "vivado-ip-recipe/v1",
+  "created_at": "2026-07-12T21:45:18",
+  "ip_name": "vio",
+  "recipe_name": "hx7a75a-ip-test-2in-2out",
+  "module_name": "vio_ip_test",
+  "version": "3.0",
+  "status": "validated",
+  "config": {
+    "CONFIG.C_NUM_PROBE_IN": "2",
+    "CONFIG.C_NUM_PROBE_OUT": "2",
+    "CONFIG.C_PROBE_IN0_WIDTH": "32",
+    "CONFIG.C_PROBE_IN1_WIDTH": "1",
+    "CONFIG.C_PROBE_OUT0_WIDTH": "8",
+    "CONFIG.C_PROBE_OUT0_INIT_VAL": "0xA5",
+    "CONFIG.C_PROBE_OUT1_WIDTH": "1",
+    "CONFIG.C_PROBE_OUT1_INIT_VAL": "0x0",
+    "CONFIG.C_EN_SYNCHRONIZATION": "1",
+    "CONFIG.C_EN_PROBE_IN_ACTIVITY": "1"
+  },
+  "defaults": {
+    "CONFIG.C_NUM_PROBE_IN": "1",
+    "CONFIG.C_NUM_PROBE_OUT": "1",
+    "CONFIG.C_PROBE_IN0_WIDTH": "1",
+    "CONFIG.C_PROBE_IN1_WIDTH": "1",
+    "CONFIG.C_PROBE_OUT0_WIDTH": "1",
+    "CONFIG.C_PROBE_OUT0_INIT_VAL": "0x0",
+    "CONFIG.C_PROBE_OUT1_WIDTH": "1",
+    "CONFIG.C_PROBE_OUT1_INIT_VAL": "0x0",
+    "CONFIG.C_EN_SYNCHRONIZATION": "1",
+    "CONFIG.C_EN_PROBE_IN_ACTIVITY": "1"
+  },
+  "final": {
+    "CONFIG.C_NUM_PROBE_IN": "2",
+    "CONFIG.C_NUM_PROBE_OUT": "2",
+    "CONFIG.C_PROBE_IN0_WIDTH": "32",
+    "CONFIG.C_PROBE_IN1_WIDTH": "1",
+    "CONFIG.C_PROBE_OUT0_WIDTH": "8",
+    "CONFIG.C_PROBE_OUT0_INIT_VAL": "0xA5",
+    "CONFIG.C_PROBE_OUT1_WIDTH": "1",
+    "CONFIG.C_PROBE_OUT1_INIT_VAL": "0x0",
+    "CONFIG.C_EN_SYNCHRONIZATION": "1",
+    "CONFIG.C_EN_PROBE_IN_ACTIVITY": "1"
+  },
+  "ports": [
+    "clk",
+    "probe_in0",
+    "probe_in1",
+    "probe_out0",
+    "probe_out1"
+  ],
+  "generated_files": [],
+  "audit": {
+    "status": "ok",
+    "changes": {
+      "CONFIG.C_NUM_PROBE_IN": {
+        "default": "1",
+        "final": "2"
+      },
+      "CONFIG.C_NUM_PROBE_OUT": {
+        "default": "1",
+        "final": "2"
+      },
+      "CONFIG.C_PROBE_IN0_WIDTH": {
+        "default": "1",
+        "final": "32"
+      },
+      "CONFIG.C_PROBE_OUT0_INIT_VAL": {
+        "default": "0x0",
+        "final": "0xA5"
+      },
+      "CONFIG.C_PROBE_OUT0_WIDTH": {
+        "default": "1",
+        "final": "8"
+      }
+    },
+    "resolved_hazards": [],
+    "unexpected_ports": []
+  },
+  "notes": [
+    "Generic HX7A75A declaration smoke test: probe_in0 is a 32-bit counter, probe_in1 is a heartbeat, probe_out0 is an 8-bit control byte initialized to 0xA5, and probe_out1 is a one-bit trigger initialized to zero.",
+    "The VIO behavioral simulation model verifies port widths and output initial values only; JTAG runtime write/pulse behavior requires Hardware Manager validation on a programmed device.",
+    "The minimal synthesis wrapper intentionally leaves generic observation/control top-level ports physically unconstrained, so UCIO-1/NSTD-1 are expected; no implementation or bitstream result is claimed."
+  ],
+  "evidence": [
+    "vivado-ip MCP validate_config status=ok for Vivado 2023.2 and xc7a75tfgg484-2 on 2026-07-12.",
+    "E:/CODE_storage/FPGA/IP_test/08_vio/artifacts/analysis.json: XSim 64-cycle port/init-value test status=pass.",
+    "E:/CODE_storage/FPGA/IP_test/08_vio/reports/vivado_result.json: VIO target generation, XSim, and minimal-top synthesis status=pass.",
+    "E:/CODE_storage/FPGA/IP_test/08_vio/reports/verification_summary.md: synthesis timing/utilization and DRC scope."
+  ]
+}

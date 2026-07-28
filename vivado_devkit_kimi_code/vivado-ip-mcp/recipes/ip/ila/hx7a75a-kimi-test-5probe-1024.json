@@ -1,0 +1,33 @@
+{
+  "schema": "vivado-ip-recipe/v1",
+  "created_at": "2026-07-22T23:55:00",
+  "ip_name": "ila",
+  "recipe_name": "hx7a75a-kimi-test-5probe-1024",
+  "module_name": "ila_kimi",
+  "version": "6.2",
+  "status": "validated",
+  "config": {
+    "CONFIG.C_NUM_OF_PROBES": "5",
+    "CONFIG.C_PROBE0_WIDTH": "16",
+    "CONFIG.C_PROBE1_WIDTH": "16",
+    "CONFIG.C_PROBE2_WIDTH": "32",
+    "CONFIG.C_PROBE3_WIDTH": "17",
+    "CONFIG.C_PROBE4_WIDTH": "4",
+    "CONFIG.C_PROBE0_TYPE": "1",
+    "CONFIG.C_PROBE1_TYPE": "1",
+    "CONFIG.C_PROBE2_TYPE": "1",
+    "CONFIG.C_PROBE3_TYPE": "1",
+    "CONFIG.C_PROBE4_TYPE": "1",
+    "CONFIG.C_DATA_DEPTH": "1024",
+    "CONFIG.C_INPUT_PIPE_STAGES": "1",
+    "CONFIG.C_ADV_TRIGGER": "false"
+  },
+  "ports": ["clk", "probe0[15:0]", "probe1[15:0]", "probe2[31:0]", "probe3[16:0]", "probe4[3:0]"],
+  "notes": [
+    "Kimi_test capture ILA: A/B operands, 32b mult product, 17b logic result, 4b mode. All probes DATA-only.",
+    "DATA-only probes cannot form trigger conditions; capture with run_hw_ila -trigger_now, then write_hw_ila_data -csv_file."
+  ],
+  "evidence": [
+    "E:/CODE_storage/FPGA/Kimi/Kimi_test hardware/fastflow/captures/kimi_test_ila.csv: 1024-sample capture on xc7a75t_0 matching VIO-computed product (0x7FFF^2=0x3FFF0001), Vivado 2023.2, 2026-07-23."
+  ]
+}

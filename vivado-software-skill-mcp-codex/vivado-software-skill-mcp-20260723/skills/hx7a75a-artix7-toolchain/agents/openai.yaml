@@ -1,0 +1,4 @@
+interface:
+  display_name: "HX7A75A Vivado 2023.2"
+  short_description: "HX7A75A Vivado project workflow"
+  default_prompt: "Use $hx7a75a-artix7-toolchain to create, inspect, or build HX7A75A Vivado 2023.2 projects."

@@ -1,0 +1,598 @@
+{
+  "ip_name": "xfft",
+  "version": "9.1",
+  "vlnv": "xilinx.com:ip:xfft:9.1",
+  "ip_dir": "E:\\NoSpaceProgram\\Xilinx\\Vivado\\2023.2\\data\\ip\\xilinx\\xfft_v9_1",
+  "param_count": 33,
+  "params": [
+    {
+      "name": "ASSOCIATED_BUSIF",
+      "config_key": "CONFIG.ASSOCIATED_BUSIF",
+      "xgui_seen": false,
+      "component_seen": true,
+      "default": "S_AXIS_CONFIG:M_AXIS_DATA:M_AXIS_STATUS:S_AXIS_DATA",
+      "component_value_attrs": {
+        "id": "BUSIFPARAM_VALUE.ACLK_INTF.ASSOCIATED_BUSIF"
+      }
+    },
+    {
+      "name": "ASSOCIATED_CLKEN",
+      "config_key": "CONFIG.ASSOCIATED_CLKEN",
+      "xgui_seen": false,
+      "component_seen": true,
+      "default": "aclken",
+      "component_value_attrs": {
+        "id": "BUSIFPARAM_VALUE.ACLK_INTF.ASSOCIATED_CLKEN"
+      }
+    },
+    {
+      "name": "ASSOCIATED_RESET",
+      "config_key": "CONFIG.ASSOCIATED_RESET",
+      "xgui_seen": false,
+      "component_seen": true,
+      "default": "aresetn",
+      "component_value_attrs": {
+        "id": "BUSIFPARAM_VALUE.ACLK_INTF.ASSOCIATED_RESET"
+      }
+    },
+    {
+      "name": "Component_Name",
+      "config_key": "CONFIG.Component_Name",
+      "xgui_seen": false,
+      "component_seen": true,
+      "default": "xfft_v9_1",
+      "component_value_attrs": {
+        "resolve": "user",
+        "id": "PARAM_VALUE.Component_Name",
+        "order": "1"
+      }
+    },
+    {
+      "name": "FREQ_HZ",
+      "config_key": "CONFIG.FREQ_HZ",
+      "xgui_seen": false,
+      "component_seen": true,
+      "default": "100000000",
+      "component_value_attrs": {
+        "format": "long",
+        "resolve": "user",
+        "id": "BUSIFPARAM_VALUE.ACLK_INTF.FREQ_HZ"
+      },
+      "value_type": "long"
+    },
+    {
+      "name": "POLARITY",
+      "config_key": "CONFIG.POLARITY",
+      "xgui_seen": false,
+      "component_seen": true,
+      "default": "ACTIVE_HIGH",
+      "component_value_attrs": {
+        "id": "BUSIFPARAM_VALUE.ACLKEN_INTF.POLARITY"
+      }
+    },
+    {
+      "name": "SENSITIVITY",
+      "config_key": "CONFIG.SENSITIVITY",
+      "xgui_seen": false,
+      "component_seen": true,
+      "default": "EDGE_RISING",
+      "component_value_attrs": {
+        "id": "BUSIFPARAM_VALUE.EVENT_DATA_OUT_CHANNEL_HALT_INTF.SENSITIVITY"
+      }
+    },
+    {
+      "name": "aclken",
+      "config_key": "CONFIG.aclken",
+      "xgui_seen": false,
+      "component_seen": true,
+      "default": "false",
+      "component_value_attrs": {
+        "format": "bool",
+        "resolve": "user",
+        "id": "PARAM_VALUE.aclken",
+        "order": "13"
+      },
+      "value_type": "bool"
+    },
+    {
+      "name": "aresetn",
+      "config_key": "CONFIG.aresetn",
+      "xgui_seen": false,
+      "component_seen": true,
+      "default": "false",
+      "component_value_attrs": {
+        "format": "bool",
+        "resolve": "user",
+        "id": "PARAM_VALUE.aresetn",
+        "order": "14"
+      },
+      "value_type": "bool"
+    },
+    {
+      "name": "butterfly_type",
+      "config_key": "CONFIG.butterfly_type",
+      "xgui_seen": false,
+      "component_seen": true,
+      "default": "use_luts",
+      "component_value_attrs": {
+        "resolve": "user",
+        "id": "PARAM_VALUE.butterfly_type",
+        "choiceRef": "choice_pairs_f1e84c8a",
+        "order": "26"
+      },
+      "choice_ref": "choice_pairs_f1e84c8a",
+      "legal_values": [
+        "use_luts",
+        "use_xtremedsp_slices"
+      ]
+    },
+    {
+      "name": "channels",
+      "config_key": "CONFIG.channels",
+      "xgui_seen": false,
+      "component_seen": true,
+      "default": "1",
+      "component_value_attrs": {
+        "resolve": "user",
+        "id": "PARAM_VALUE.channels",
+        "choiceRef": "choice_list_fe47964f",
+        "order": "2"
+      },
+      "choice_ref": "choice_list_fe47964f",
+      "legal_values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ]
+    },
+    {
+      "name": "complex_mult_type",
+      "config_key": "CONFIG.complex_mult_type",
+      "xgui_seen": false,
+      "component_seen": true,
+      "default": "use_mults_resources",
+      "component_value_attrs": {
+        "resolve": "user",
+        "id": "PARAM_VALUE.complex_mult_type",
+        "choiceRef": "choice_pairs_9318db19",
+        "order": "25"
+      },
+      "choice_ref": "choice_pairs_9318db19",
+      "legal_values": [
+        "use_mults_resources",
+        "use_mults_performance",
+        "use_luts"
+      ]
+    },
+    {
+      "name": "cyclic_prefix_insertion",
+      "config_key": "CONFIG.cyclic_prefix_insertion",
+      "xgui_seen": false,
+      "component_seen": true,
+      "default": "false",
+      "component_value_attrs": {
+        "format": "bool",
+        "resolve": "user",
+        "id": "PARAM_VALUE.cyclic_prefix_insertion",
+        "order": "19"
+      },
+      "value_type": "bool"
+    },
+    {
+      "name": "data_format",
+      "config_key": "CONFIG.data_format",
+      "xgui_seen": false,
+      "component_seen": true,
+      "default": "fixed_point",
+      "component_value_attrs": {
+        "resolve": "user",
+        "id": "PARAM_VALUE.data_format",
+        "choiceRef": "choice_pairs_57e38242",
+        "order": "8"
+      },
+      "choice_ref": "choice_pairs_57e38242",
+      "legal_values": [
+        "fixed_point",
+        "floating_point"
+      ]
+    },
+    {
+      "name": "implementation_options",
+      "config_key": "CONFIG.implementation_options",
+      "xgui_seen": false,
+      "component_seen": true,
+      "default": "automatically_select",
+      "component_value_attrs": {
+        "resolve": "user",
+        "id": "PARAM_VALUE.implementation_options",
+        "choiceRef": "choice_pairs_1eafbe1f",
+        "order": "5"
+      },
+      "choice_ref": "choice_pairs_1eafbe1f",
+      "legal_values": [
+        "automatically_select",
+        "pipelined_streaming_io",
+        "radix_2_lite_burst_io",
+        "radix_2_burst_io",
+        "radix_4_burst_io"
+      ]
+    },
+    {
+      "name": "input_width",
+      "config_key": "CONFIG.input_width",
+      "xgui_seen": false,
+      "component_seen": true,
+      "default": "16",
+      "component_value_attrs": {
+        "resolve": "user",
+        "id": "PARAM_VALUE.input_width",
+        "choiceRef": "choice_list_97cb0d77",
+        "order": "9"
+      },
+      "choice_ref": "choice_list_97cb0d77",
+      "legal_values": [
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34"
+      ]
+    },
+    {
+      "name": "memory_options_data",
+      "config_key": "CONFIG.memory_options_data",
+      "xgui_seen": false,
+      "component_seen": true,
+      "default": "block_ram",
+      "component_value_attrs": {
+        "resolve": "user",
+        "id": "PARAM_VALUE.memory_options_data",
+        "choiceRef": "choice_pairs_8e8f3fbc",
+        "order": "20"
+      },
+      "choice_ref": "choice_pairs_8e8f3fbc",
+      "legal_values": [
+        "block_ram",
+        "distributed_ram"
+      ]
+    },
+    {
+      "name": "memory_options_hybrid",
+      "config_key": "CONFIG.memory_options_hybrid",
+      "xgui_seen": false,
+      "component_seen": true,
+      "default": "false",
+      "component_value_attrs": {
+        "format": "bool",
+        "resolve": "user",
+        "id": "PARAM_VALUE.memory_options_hybrid",
+        "order": "24"
+      },
+      "value_type": "bool"
+    },
+    {
+      "name": "memory_options_phase_factors",
+      "config_key": "CONFIG.memory_options_phase_factors",
+      "xgui_seen": false,
+      "component_seen": true,
+      "default": "block_ram",
+      "component_value_attrs": {
+        "resolve": "user",
+        "id": "PARAM_VALUE.memory_options_phase_factors",
+        "choiceRef": "choice_pairs_8e8f3fbc",
+        "order": "21"
+      },
+      "choice_ref": "choice_pairs_8e8f3fbc",
+      "legal_values": [
+        "block_ram",
+        "distributed_ram"
+      ]
+    },
+    {
+      "name": "memory_options_reorder",
+      "config_key": "CONFIG.memory_options_reorder",
+      "xgui_seen": false,
+      "component_seen": true,
+      "default": "block_ram",
+      "component_value_attrs": {
+        "resolve": "user",
+        "id": "PARAM_VALUE.memory_options_reorder",
+        "choiceRef": "choice_pairs_8e8f3fbc",
+        "order": "22"
+      },
+      "choice_ref": "choice_pairs_8e8f3fbc",
+      "legal_values": [
+        "block_ram",
+        "distributed_ram"
+      ]
+    },
+    {
+      "name": "number_of_stages_using_block_ram_for_data_and_phase_factors",
+      "config_key": "CONFIG.number_of_stages_using_block_ram_for_data_and_phase_factors",
+      "xgui_seen": false,
+      "component_seen": true,
+      "default": "1",
+      "component_value_attrs": {
+        "resolve": "user",
+        "id": "PARAM_VALUE.number_of_stages_using_block_ram_for_data_and_phase_factors",
+        "choiceRef": "choice_list_35aeccbc",
+        "order": "23"
+      },
+      "choice_ref": "choice_list_35aeccbc",
+      "legal_values": [
+        "1"
+      ]
+    },
+    {
+      "name": "output_ordering",
+      "config_key": "CONFIG.output_ordering",
+      "xgui_seen": false,
+      "component_seen": true,
+      "default": "bit_reversed_order",
+      "component_value_attrs": {
+        "resolve": "user",
+        "id": "PARAM_VALUE.output_ordering",
+        "choiceRef": "choice_pairs_6d049389",
+        "order": "18"
+      },
+      "choice_ref": "choice_pairs_6d049389",
+      "legal_values": [
+        "bit_reversed_order",
+        "natural_order"
+      ]
+    },
+    {
+      "name": "ovflo",
+      "config_key": "CONFIG.ovflo",
+      "xgui_seen": false,
+      "component_seen": true,
+      "default": "false",
+      "component_value_attrs": {
+        "format": "bool",
+        "resolve": "user",
+        "id": "PARAM_VALUE.ovflo",
+        "order": "15"
+      },
+      "value_type": "bool"
+    },
+    {
+      "name": "phase_factor_width",
+      "config_key": "CONFIG.phase_factor_width",
+      "xgui_seen": false,
+      "component_seen": true,
+      "default": "16",
+      "component_value_attrs": {
+        "resolve": "user",
+        "id": "PARAM_VALUE.phase_factor_width",
+        "choiceRef": "choice_list_97cb0d77",
+        "order": "10"
+      },
+      "choice_ref": "choice_list_97cb0d77",
+      "legal_values": [
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34"
+      ]
+    },
+    {
+      "name": "rounding_modes",
+      "config_key": "CONFIG.rounding_modes",
+      "xgui_seen": false,
+      "component_seen": true,
+      "default": "truncation",
+      "component_value_attrs": {
+        "resolve": "user",
+        "id": "PARAM_VALUE.rounding_modes",
+        "choiceRef": "choice_pairs_d9974fab",
+        "order": "12"
+      },
+      "choice_ref": "choice_pairs_d9974fab",
+      "legal_values": [
+        "convergent_rounding",
+        "truncation"
+      ]
+    },
+    {
+      "name": "run_time_configurable_transform_length",
+      "config_key": "CONFIG.run_time_configurable_transform_length",
+      "xgui_seen": false,
+      "component_seen": true,
+      "default": "false",
+      "component_value_attrs": {
+        "format": "bool",
+        "resolve": "user",
+        "id": "PARAM_VALUE.run_time_configurable_transform_length",
+        "order": "7"
+      },
+      "value_type": "bool"
+    },
+    {
+      "name": "scaling_options",
+      "config_key": "CONFIG.scaling_options",
+      "xgui_seen": false,
+      "component_seen": true,
+      "default": "scaled",
+      "component_value_attrs": {
+        "resolve": "user",
+        "id": "PARAM_VALUE.scaling_options",
+        "choiceRef": "choice_pairs_ac28c7b3",
+        "order": "11"
+      },
+      "choice_ref": "choice_pairs_ac28c7b3",
+      "legal_values": [
+        "block_floating_point",
+        "scaled",
+        "unscaled"
+      ]
+    },
+    {
+      "name": "target_clock_frequency",
+      "config_key": "CONFIG.target_clock_frequency",
+      "xgui_seen": false,
+      "component_seen": true,
+      "default": "250",
+      "component_value_attrs": {
+        "format": "long",
+        "resolve": "user",
+        "id": "PARAM_VALUE.target_clock_frequency",
+        "order": "4",
+        "minimum": "1",
+        "maximum": "1000",
+        "rangeType": "long"
+      },
+      "range": {
+        "min": "1",
+        "max": "1000",
+        "type": "long"
+      },
+      "value_type": "long"
+    },
+    {
+      "name": "target_data_throughput",
+      "config_key": "CONFIG.target_data_throughput",
+      "xgui_seen": false,
+      "component_seen": true,
+      "default": "50",
+      "component_value_attrs": {
+        "format": "long",
+        "resolve": "user",
+        "id": "PARAM_VALUE.target_data_throughput",
+        "order": "6",
+        "minimum": "1",
+        "maximum": "1000",
+        "rangeType": "long"
+      },
+      "range": {
+        "min": "1",
+        "max": "1000",
+        "type": "long"
+      },
+      "value_type": "long"
+    },
+    {
+      "name": "throttle_scheme",
+      "config_key": "CONFIG.throttle_scheme",
+      "xgui_seen": false,
+      "component_seen": true,
+      "default": "nonrealtime",
+      "component_value_attrs": {
+        "resolve": "user",
+        "id": "PARAM_VALUE.throttle_scheme",
+        "choiceRef": "choice_pairs_2533cddb",
+        "order": "17"
+      },
+      "choice_ref": "choice_pairs_2533cddb",
+      "legal_values": [
+        "nonrealtime",
+        "realtime"
+      ]
+    },
+    {
+      "name": "transform_length",
+      "config_key": "CONFIG.transform_length",
+      "xgui_seen": false,
+      "component_seen": true,
+      "default": "1024",
+      "component_value_attrs": {
+        "resolve": "user",
+        "id": "PARAM_VALUE.transform_length",
+        "choiceRef": "choice_list_c6b1d5d0",
+        "order": "3"
+      },
+      "choice_ref": "choice_list_c6b1d5d0",
+      "legal_values": [
+        "8",
+        "16",
+        "32",
+        "64",
+        "128",
+        "256",
+        "512",
+        "1024",
+        "2048",
+        "4096",
+        "8192",
+        "16384",
+        "32768",
+        "65536"
+      ]
+    },
+    {
+      "name": "viewChecksum",
+      "config_key": "CONFIG.viewChecksum",
+      "xgui_seen": false,
+      "component_seen": true,
+      "default": "823615fa",
+      "component_value_attrs": {}
+    },
+    {
+      "name": "xk_index",
+      "config_key": "CONFIG.xk_index",
+      "xgui_seen": false,
+      "component_seen": true,
+      "default": "false",
+      "component_value_attrs": {
+        "format": "bool",
+        "resolve": "user",
+        "id": "PARAM_VALUE.xk_index",
+        "order": "16"
+      },
+      "value_type": "bool"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+display_name: Vivado Hardware Fastflow
+short_description: Post-code Vivado build and board automation.
+default_prompt: Use Vivado Tcl to inspect an existing project, run the lightest valid build or hardware route, and report artifacts.

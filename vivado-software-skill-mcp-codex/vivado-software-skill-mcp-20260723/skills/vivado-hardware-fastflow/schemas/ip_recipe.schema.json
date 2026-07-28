@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Vivado IP Recipe",
+  "type": "object",
+  "required": ["name", "vlnv", "tested", "intent_schema", "config_map", "validation"],
+  "properties": {
+    "name": {"type": "string"},
+    "description": {"type": "string"},
+    "status": {
+      "type": "string",
+      "enum": ["validated", "candidate", "broken"],
+      "default": "candidate"
+    },
+    "vlnv": {"type": "string"},
+    "tested": {
+      "type": "object",
+      "properties": {
+        "vivado": {"type": "array", "items": {"type": "string"}},
+        "parts": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "intent_schema": {"type": "object"},
+    "config_map": {
+      "type": "object",
+      "additionalProperties": {"type": "string"}
+    },
+    "defaults": {"type": "object"},
+    "validation": {
+      "type": "object",
+      "properties": {
+        "commands": {"type": "array", "items": {"type": "string"}},
+        "expected_files": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "pitfalls": {"type": "array", "items": {"type": "string"}},
+    "notes": {"type": "array", "items": {"type": "string"}},
+    "evidence": {"type": "array", "items": {"type": "string"}},
+    "recheck": {"type": "array", "items": {"type": "string"}}
+  }
+}
